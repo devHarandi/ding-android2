@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    android:background="@drawable/recycler_bg"
+    android:padding="15dp"
+    >
+    <RelativeLayout
+        android:id="@+id/button_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <ImageView
+            android:id="@+id/remove_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_action_clear"
+            android:layout_marginRight="5dp"/>
+        <ImageView
+            android:id="@+id/edit_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_action_edit"
+            android:layout_toRightOf="@+id/remove_btn"/>
+    </RelativeLayout>
+    <TextView
+        android:id="@+id/employee_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/shift_title"
+        android:textColor="@color/text_color"
+        android:textSize="@dimen/textsize_small"
+        android:gravity="right|center_vertical"
+        android:layout_toRightOf="@+id/button_layout"
+        android:layout_marginRight="15dp"
+        android:layout_centerVertical="true"/>
+
+</RelativeLayout>

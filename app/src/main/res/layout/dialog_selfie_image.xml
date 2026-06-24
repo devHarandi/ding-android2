@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:id="@+id/bar_layout"
+        android:layout_height="?attr/actionBarSize"
+        android:layout_width="match_parent"
+        android:background="@color/colorPrimary"
+        android:layout_alignParentTop="true">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:src="@drawable/ic_action_check"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:id="@+id/time_check_btn"/>
+        <TextView
+            android:id="@+id/time_bar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/main_background"
+            android:textSize="@dimen/textsize_big"
+            android:layout_centerInParent="true"
+            android:text="@string/selfie_toding_title"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:visibility="visible"
+            android:tag="bold"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:src="@drawable/ic_action_close"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:id="@+id/time_clos_btn"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:src="@drawable/ic_action_refresh"
+            android:layout_centerVertical="true"
+            android:layout_toLeftOf="@+id/time_check_btn"
+            android:id="@+id/again_btn"
+            android:visibility="gone"/>
+    </RelativeLayout>
+    <ImageView
+        android:id="@+id/image_selfie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/bar_layout"
+        android:scaleType="fitXY"
+        android:adjustViewBounds="true"/>
+</RelativeLayout>

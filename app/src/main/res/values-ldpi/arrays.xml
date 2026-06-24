@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="attendance_switch">
+        <item>@string/att_switch_on_txt</item>
+        <item>@string/att_switch_off_txt</item>
+    </string-array>
+    <string-array name="report_type_switch">
+        <item>@string/special_report_title</item>
+        <item>@string/monthly_report_title</item>
+    </string-array>
+</resources>

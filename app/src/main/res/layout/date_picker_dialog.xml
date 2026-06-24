@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark">
+    <RelativeLayout
+        android:id="@+id/bar_layout"
+        android:layout_height="?attr/actionBarSize"
+        android:layout_width="match_parent"
+        android:background="@color/colorPrimary">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:src="@drawable/ic_action_check"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:id="@+id/time_check_btn"/>
+        <TextView
+            android:id="@+id/time_bar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/main_background"
+            android:textSize="@dimen/textsize_big"
+            android:layout_centerInParent="true"
+            android:text="@string/internalholiday_dialogtitle"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:visibility="visible"
+            android:tag="bold"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:src="@drawable/ic_action_close"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:id="@+id/time_clos_btn"/>
+    </RelativeLayout>
+    <EditText
+        android:id="@+id/holiday_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/holidayname_title"
+        android:padding="10dp"
+        android:layout_marginTop="5dp"
+        android:textColor="@color/text_color"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:layout_marginRight="10dp"
+        android:layout_marginLeft="10dp"
+        android:background="@drawable/new_edittext_background" />
+<com.myappsun.ding.Library.ir.smartlab.persiandatepicker.PersianDatePicker
+    android:id="@+id/persian_datepicker"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    app:displayMonthNames="true"
+    android:layout_marginTop="5dp"/>
+</LinearLayout>

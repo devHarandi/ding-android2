@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    android:id="@+id/root"
+    android:background="@drawable/recycler_bg"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1.7"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="5dp">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_chevron_left_black_24dp"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1.6"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/total_worktime_title"
+                android:textColor="@color/text_color"
+                android:textSize="@dimen/textsize_bigsmall" />
+
+            <TextView
+                android:id="@+id/total_txt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="__:__"
+                android:textColor="@color/text_color"
+                android:textSize="@dimen/textsize_bigsmall"
+                android:tag="farsi"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginRight="5dp"
+        android:layout_weight="1.5"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:padding="5dp">
+
+        <TextView
+            android:id="@+id/first_time_txt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-----تا-----"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:tag="farsi"/>
+
+        <TextView
+            android:id="@+id/second_time_txt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-----تا-----"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:tag="farsi"/>
+
+        <TextView
+            android:id="@+id/third_time_txt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-----تا-----"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:tag="farsi"/>
+        <TextView
+            android:id="@+id/leave_mission_txt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:tag="farsi"/>
+    </LinearLayout>
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="@color/colorPrimary"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1.7"
+        android:gravity="center_horizontal|center_vertical"
+        android:orientation="vertical"
+        android:padding="5dp">
+
+        <!--<TextView
+            android:id="@+id/day_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:tag="farsi"
+            android:text="5"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall" />-->
+
+        <TextView
+            android:id="@+id/month_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="فروردین"
+            android:gravity="center"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:tag="farsi"/>
+
+        <!--<TextView
+            android:id="@+id/year_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:tag="farsi"
+            android:text="1395"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall" />-->
+    </LinearLayout>
+</LinearLayout>

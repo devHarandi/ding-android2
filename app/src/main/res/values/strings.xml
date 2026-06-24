@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- صفحه امروز  -->
+    <string name="online_status_title" translatable="false">وضعیت لحظه ای</string>
+    <string name="empty_list" translatable="false">هنوز هیچ کارمند فعالی موجود نمی باشد</string>
+    <string name="delay_title" translatable="false">تاخیر از ساعت</string>  <!-- changed  -->
+    <string name="wait_enter_title" translatable="false">شروع ساعت کاری %1$s می باشد.</string>  <!-- changed  -->
+    <string name="enter_title" translatable="false">ورود</string>
+    <string name="exit_title" translatable="false">خروج</string>
+    <string name="absent_title" translatable="false">عدم حضور</string>
+
+    <!-- تنظیمات -->
+    <string name="setting_title_drawermenu" translatable="false">تنظیمات</string>
+    <string name="setting_page_namelastname_title" translatable="false">نام و نام خانوادگی :</string>
+    <string name="enter_mobile_title1" translatable="false">شماره تلفن همراه</string>
+    <!--NO_NEED-->
+    <string name="setting_expiredate_title" translatable="false">تعداد روزهای باقی مانده تا اتمام حساب اشتراک</string> <!-- changed  -->
+    <!--NO_NEED-->
+    <string name="addselfemplyee_setting_title" translatable="false">افزودن خود به لیست حضور و غیاب</string> <!-- changed  -->
+    <string name="notif_setting_title" translatable="false">دریافت اطلاعیه (نوتیفیکیشن)</string> <!-- changed  -->
+    <string name="telegram_setting_title" translatable="false">دریافت تصویر کاربری تلگرام شما</string> <!-- changed  -->
+    <string name="guide_settingtitle" translatable="false">مشاهده مجدد راهنمای اپلیکیشن</string>
+
+    <!-- درباره سامانه دینگ -->
+    <string name="aboutding_title_drawermenu" translatable="false">درباره سامانه دینگ</string>
+    <string name="about_ding_title" translatable="false">درباره سامانه دینگ</string>
+    <string name="about_app_txt" translatable="false">سامانه حضور و غیاب دینگ متشکل از یک دستگاه بی سیم، اپلیکیشن موبایل و حساب اشتراک یکساله می باشد. کارکنان یک مجموعه (واحد کسب و کار) با نصب اپلیکیشن و قرار داشتن در مجاورت دستگاه دینگ، ورود و خروج خود را به صورت آنلاین ثبت می‌نمایند. بلافاصله مدیر مجموعه از وضعیت حضور و غیاب کارکنان، بر روی گوشی تلفن هوشمند خود مطلع خواهد شد.</string> <!-- changed  -->
+    <string name="web_ding_title" translatable="false">وب سایت دینگ</string>
+
+    <!-- کارکنان -->
+    <string name="employee_title_drawermenu" translatable="false">کارکنان</string>
+    <string name="shift_title" translatable="false">شیفت</string>
+    <string name="employee_title_tab_title" translatable="false">کارکنان</string>
+    <string name="employee_status_activated_title" translatable="false">فعال</string>  <!-- changed  -->
+    <string name="employee_status_invited_title" translatable="false">دعوت شده</string>
+    <string name="empty_employee_msg" translatable="false">هیچ کارمندی تعریف نشده است</string> <!-- changed  -->
+
+    <!-- فرم ثبت کارمند -->
+    <string name="add_employee_title" translatable="false">افزودن کارمند جدید</string>
+    <!--NO_NEED-->
+    <string name="contact_number_title" translatable="false">شماره تلفن همراه:</string> <!-- changed  -->
+    <string name="name_title" translatable="false">نام</string>
+    <string name="lastname_title" translatable="false">نام خانوادگی</string>
+    <string name="gender_title" translatable="false">جنسیت</string>
+    <string name="male_title" translatable="false">مرد</string> <!-- changed  -->
+    <string name="female_title" translatable="false">زن</string> <!-- changed  -->
+    <!--NO_NEED-->
+    <string name="shift_title2" translatable="false">شیفت</string>
+    <string name="has_shift_title" translatable="false">دارد</string>
+    <string name="donthas_shift_title" translatable="false">ندارد</string>
+    <!--NO_NEED-->
+    <string name="select_shift_title" translatable="false">انتخاب شیفت</string>
+    <!--NO_NEED-->
+    <string name="physical_reqired" translatable="false">نیاز به فعال سازی حضوری با کیوآرکد</string>
+    <string name="manage_qrcode_description" translatable="false">در صورت انتخاب این گزینه، کارمند مذکور باید برای فعال سازی اپلیکیشن خود، کیوآرکد مختص به واحد کسب و کار شما را از روی گوشی تلفن همراه شما اسکن نماید.  این کار به این منظور انجام می‌شود که مدیر اطمینان حاصل کند اپلیکیشن دینگ بر روی گوشی اصلی کارمند نصب شده است. ضمنا کیوآرکد مذکور در اسلاید منوی بخش نمایش کیوآرکد فعال سازی کارمند و یا کارت حساب اشتراک یکساله دینگ موجود می باشد.</string> <!-- changed  -->
+    <string name="view_all_report_title2" translatable="false">مشاهده گزارش تمام کارکنان</string>
+    <string name="register_button" translatable="false">ثبت</string>
+
+    <!--  اعتبارسنجی فرم ثبت کارمند -->
+    <!--NO_NEED-->
+    <!--NO NEED-->
+    <string name="select_gender_msg" translatable="false">لطفا جنسیت را انتخاب کنید</string>
+    <string name="mobile_insert_msg2" translatable="false">لطفا شماره تلفن همراه کارمند را وارد کنید</string> <!-- changed  -->
+    <string name="select_name_msg2" translatable="false">لطفا نام کارمند را وارد کنید</string> <!-- changed  -->
+    <string name="select_lastname_msg2" translatable="false">لطفا نام خانوادگی کارمند را وارد کنید</string>
+    <string name="mobile_no_msg" translatable="false">شماره تلفن همراه می بایست ۱۰ رقم باشد</string>
+    <string name="select_shift_msg" translatable="false">لطفا برای کارمند مورد نظر، یک شیفت انتخاب کنید</string> <!-- changed  -->
+
+    <!-- صفحه بازبینی ثبت کارمند -->
+    <string name="add_employee_title2" translatable="false">افزودن کارمند جدید</string>
+    <string name="confirm_info_title" translatable="false">بازبینی اطلاعات</string>
+    <string name="contact_number_title2" translatable="false">شماره تلفن همراه:</string>
+    <string name="name_title2" translatable="false">نام:</string>
+    <string name="lastname_title2" translatable="false">نام خانوادگی:</string>
+    <string name="gender_title2" translatable="false">جنسیت</string>
+    <string name="female_title2" translatable="false">زن</string>
+    <string name="male_title2" translatable="false">مرد</string>
+    <string name="shift_title3" translatable="false">شیفت:</string>
+    <string name="donthas_shift_title2" translatable="false">ندارد</string>
+    <string name="physical_reqired2" translatable="false">نیاز به فعال سازی حضوری با کیوآرکد</string>
+    <string name="has_shift_title2" translatable="false">دارد</string>
+    <string name="donthas_shift_title3" translatable="false">ندارد</string>
+    <string name="view_all_report_title3" translatable="false">امکان مشاهده گزارش تمام کارکنان:</string>
+    <!--NOT_DEFINED-->
+    <!--NOT_DEFINED-->
+    <string name="correct_btn" translatable="false">اصلاح اطلاعات</string> <!-- changed  -->
+    <string name="accept_btn" translatable="false">تایید</string>
+    <string name="lastdata_equal_current_msg" translatable="false">اطلاعات وارد شده با اطلاعات قبلی تداخل دارد</string>
+    <string name="success_add_employee_msg" translatable="false">کارمند جدید ثبت شد</string>
+
+    <!-- ثبت موفقیت آمیز کارمند -->
+    <string name="add_employee_title3" translatable="false">افزودن کارمند جدید</string>
+    <string name="add_employee_msg" translatable="false">به لیست کارمندان شما افزوده شد.</string>
+    <string name="female_title3" translatable="false">خانم</string>
+    <string name="male_title3" translatable="false">آقای</string>
+    <string name="final_add_employee_msg2" translatable="false">پیامک دعوت به سامانه حضور و غیاب برای ایشان ارسال می شود</string>
+    <string name="okaddempoloyee_btn" translatable="false">متوجه شدم</string>
+
+    <!-- ویرایش کارمند -->
+    <string name="employee_spec_btn" translatable="false">مشخصات کارمند</string>
+    <string name="contact_number_title3" translatable="false">شماره تلفن همراه:</string> <!-- changed  -->
+    <string name="name_title3" translatable="false">نام:</string>
+    <string name="lastname_title3" translatable="false">نام خانوادگی:</string>
+    <string name="gender_title3" translatable="false">جنسیت:</string>
+    <string name="female_title4" translatable="false">زن</string>
+    <string name="male_title4" translatable="false">مرد</string>
+    <string name="shift_name" translatable="false">نام شیفت:</string>
+    <string name="donthas_shift_title4" translatable="false">ندارد</string>
+    <string name="physical_reqired3" translatable="false">نیاز به فعال سازی حضوری با کیوآرکد:</string>
+    <!--NOT_DEFINED-->
+    <!--NOT_DEFINED-->
+    <string name="view_all_report_title4" translatable="false">مشاهده گزارش تمام کارکنان:</string>
+    <!--NOT_DEFINED-->
+    <!--NOT_DEFINED-->
+    <string name="costatus_title" translatable="false">وضعیت همکاری:</string>
+    <string name="employee_status_remove_title" translatable="false">قطع همکاری</string>
+    <string name="recostatus_title" translatable="false">در حال همکاری</string>
+    <string name="status_title2" translatable="false">وضعیت:</string>
+    <string name="employee_status_activated_title2" translatable="false">فعال</string> <!-- changed  -->
+    <string name="employee_status_invited_title2" translatable="false">دعوت شده</string>
+    <string name="edit_spec_btn" translatable="false">ویرایش مشخصات</string>
+    <string name="employee_status_recop_title" translatable="false">همکاری مجدد</string>
+    <string name="employee_status_remove_title2" translatable="false">قطع همکاری</string>
+    <string name="set_shift_btn" translatable="false">تعیین شیفت</string>
+    <!--NO_NEED-->
+    <string name="delete_account_title" translatable="false">حذف حساب کاربری</string>
+    <string name="delete_account_confirmation" translatable="false">آیا برای حذف حساب کاربری اطمینان دارید؟ </string>
+    <string name="reco_employee_confirm_msg" translatable="false">آیا برای همکاری مجدد با این کاربر اطمینان دارید؟ </string>
+    <string name="yes_title" translatable="false">بله</string>
+    <string name="no_title" translatable="false">خیر</string>
+    <string name="save_changes_msg" translatable="false">تغییرات با موفقیت ذخیره گردید</string>
+    <string name="remove_employee_confirm_msg" translatable="false">آیا برای قطع همکاری با این کارمند اطمینان دارید؟</string>
+    <string name="yes_title2" translatable="false">بله</string>
+    <string name="no_title2" translatable="false">خیر</string>
+    <string name="proccess_success_msg" translatable="false">عملیات با موفقیت انجام شد</string> <!-- changed  -->
+
+    <!-- فرم ویرایش اطلاعات فردی کارمند در صفحه ویرایش کارمند -->
+    <string name="edit_spec_btn2" translatable="false">ویرایش مشخصات</string>
+    <!--NO_NEED-->
+    <string name="name_title4" translatable="false">نام</string>
+    <string name="lastname_title4" translatable="false">نام خانوادگی</string>
+    <string name="gender_title4" translatable="false">جنسیت</string>
+    <string name="female_title5" translatable="false">زن</string>
+    <string name="male_title5" translatable="false">مرد</string>
+    <string name="view_all_report_title" translatable="false">مشاهده گزارش تمام کارکنان</string>
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <string name="select_name_msg22" translatable="false">لطفا نام را وارد کنید</string>
+    <string name="select_lastname_msg22" translatable="false">لطفا نام خانوادگی را وارد کنید</string>
+    <string name="select_gender_msg2" translatable="false">لطفا جنسیت را انتخاب کنید</string>
+
+    <!-- فرم تعیین شیفت در صفحه ویرایش کارمند -->
+    <string name="attach_shift_title" translatable="false">تعیین شیفت</string>
+    <!--NO_NEED-->
+    <string name="shift_title4" translatable="false">شیفت</string>
+    <string name="has_shift_title3" translatable="false">دارد</string>
+    <string name="donthas_shift_title5" translatable="false">ندارد</string>
+    <!--NO_NEED-->
+    <string name="select_shift_title2" translatable="false">انتخاب شیفت</string>
+    <!--NO_NEED-->
+    <string name="save_changes_msg2" translatable="false">تغییرات با موفقیت ذخیره گردید</string> <!-- changed  -->
+    <string name="select_shift_msg2" translatable="false">لطفا یک شیفت را انتخاب کنید</string>
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+
+    <!-- صفحه مدیریت شیفت -->
+    <!--NO_NEED-->
+    <string name="draft_shift_title" translatable="false">بدون عنوان</string>
+    <string name="draft_shift_title_not" translatable="false">فرم ناتمام</string>
+    <string name="empty_shift_msg" translatable="false">هیچ شیفتی تعریف نشده است</string>
+
+    <!-- حذف شیفت -->
+    <!--NO_NEED-->
+    <string name="remove_confirm_msg" translatable="false">آیا برای حذف این گزینه اطمینان دارید؟</string>
+    <string name="yes_title3" translatable="false">بله</string>
+    <string name="no_title3" translatable="false">خیر</string>
+    <string name="success_remove_shift_msg" translatable="false">شیفت با موفقیت حذف گردید.</string>
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+
+    <!-- افزودن شیفت جدید -->
+    <string name="declare_shift_title" translatable="false">تعریف شیفت</string>
+    <string name="declare_shift_title2" translatable="false">تعریف شیفت</string>
+    <string name="shift_name2" translatable="false">نام شیفت</string>
+    <string name="shift_edit_note" translatable="false">با استفاده از گزینه های زیر ساعات کاری را تعریف کنید.</string>
+    <string name="sat_day_title" translatable="false">شنبه</string>
+    <string name="sun_day_title" translatable="false">یکشنبه</string>
+    <string name="mon_day_title" translatable="false">دوشنبه</string>
+    <string name="thu_day_title" translatable="false">سه شنبه</string>
+    <string name="wed_day_title" translatable="false">چهارشنبه</string>
+    <string name="tus_day_title" translatable="false">پنجشنبه</string>
+    <string name="fri_day_title" translatable="false">جمعه</string>
+    <string name="add_subshift_title" translatable="false">تعریف ساعت کاری</string>
+    <string name="holiday_checkbox" translatable="false">تعطیل</string>
+    <!--NO_NEED-->
+    <string name="shiftdayform_set_holiday_alert_body" translatable="false">آیا مایل به حذف داده های امروز و اعلام تعطیلی هستید؟</string> <!-- changed  -->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <string name="reset_btn" translatable="false">پاک کردن اطلاعات</string>
+    <string name="register_button2" translatable="false">ثبت</string>
+    <string name="shift_time_title" translatable="false">طول شیفت</string>
+    <string name="same_as_yesterday_checkbox" translatable="false">مانند روز قبل</string>
+    <!--NO_NEED-->
+    <string name="subshift_days_incomplete_error" translatable="false">اطلاعات مربوط به روز %1$s تکمیل نشده است.</string>
+    <string name="add_subshift_msg" translatable="false">برای این شیفت باید ساعت کاری تعریف شده باشد.</string>
+    <!--NO_NEED-->
+    <string name="shift_success_send_toast" translatable="false">اطلاعات با موفقیت ارسال گردید</string>
+    <!--NOT_DEFINED دیالوگها تایتل ندارد-->
+    <string name="add_shift_dialog_message" translatable="false">آیا برای حذف تمام اطلاعات این شیفت اطمینان دارید؟</string> <!-- changed  -->
+    <string name="yes_add_shift_dialog_message" translatable="false">بله</string>
+    <string name="no_add_shift_dialog_message" translatable="false">خیر</string>
+
+    <!-- فرم ساعت کاری -->
+    <string name="subshift_page_title" translatable="false">فرم تعریف ساعت کاری</string>
+    <string name="start_time_btn" translatable="false">ساعت شروع شیفت</string>
+    <string name="end_time_btn" translatable="false">ساعت پایان شیفت</string>
+    <string name="shift_time_title2" translatable="false">طول شیفت</string>
+    <string name="advance_setting_title" translatable="false">تنظیمات پیشرفته</string>
+    <string name="delay_time_btn" translatable="false">ساعت شروع کسر کار</string>
+    <string name="has_expand_time_title" translatable="false">اضافه کار دارد؟</string>
+    <string name="cal_expand_time_after_shift" translatable="false">تغییر ساعت شروع اضافه کار</string> <!-- changed  -->
+    <string name="expand_time_btn" translatable="false">ساعت شروع اضافه کار</string>
+    <string name="exit_foje_btn" translatable="false">ساعت فرجه خروج</string>
+    <string name="overtime_insert_msg" translatable="false">ساعت شروع اضافه کار را وارد کنید</string>
+    <string name="permittedstart_insert_msg" translatable="false">ساعت شروع کسر کار را وارد کنید</string>
+    <!--NO_NEED-->
+    <string name="overtime_incorrect_msg" translatable="false">ساعت شروع اضافه کار نباید قبل از ساعت پایان کار باشد</string> <!-- changed  -->
+    <!--NO_NEED-->
+    <string name="permittedstart_incorrect_msg2" translatable="false">ساعت شروع کسر کار نباید قبل از ساعت شروع کار باشد</string> <!-- changed  -->
+    <string name="permittedstart_incorrect_msg3" translatable="false">ساعت شروع کسر کار نباید بعد از ساعت پایان کار باشد</string> <!-- changed  -->
+    <string name="shift_forjetime_error_msg" translatable="false">ساعت فرجه خروج نباید قبل از ساعت پایان کار باشد</string> <!-- changed  -->
+    <string name="start_gt_end_msg" translatable="false">ساعت شروع کار نباید بعد از ساعت پایان کار باشد</string> <!-- changed  -->
+    <!--NO_NEED-->
+
+    <!-- تعطیلات رسمی در تعریف شیفت -->
+    <string name="official_holiday_title" translatable="false">تعطیلات رسمی</string>
+    <string name="official_holiday_check" translatable="false">فعال سازی تعطیلات رسمی</string>
+    <string name="year_title" translatable="false">سال</string>
+    <!--NO_NEED-->
+
+    <!-- تعطیلات داخلی در تعریف شیفت -->
+    <string name="internal_holiday_title" translatable="false">تعطیلات داخلی</string>
+    <string name="year_title2" translatable="false">سال</string>
+    <string name="add_internal_holiday_title" translatable="false">افزودن تعطیلی</string>
+    <!--NO_NEED-->
+
+    <!-- افزودن تعطیلات داخلی -->
+    <string name="internalholiday_dialogtitle" translatable="false">انتخاب تعطیلات داخلی</string>
+    <string name="holidayname_title" translatable="false">عنوان تعطیلی</string> <!-- changed  -->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <string name="seelct_holiday_name_msg" translatable="false">لطفا عنوان تعطیلی را وارد کنید</string> <!-- changed  -->
+    <!--NO_NEED-->
+
+    <!-- حذف تعطیلات داخلی -->
+    <!--NOT_DEFINED تایتل ندارد-->
+    <string name="delete_intholoday_dialog_message" translatable="false">آیا برای حذف تعطیلی اطمینان دارید؟</string> <!-- changed  -->
+    <string name="yes_delete_intholoday_dialog_message" translatable="false">بله</string>
+    <string name="no_delete_intholoday_dialog_message" translatable="false">خیر</string>
+
+    <!-- گزارش گیری -->
+    <string name="report_title_drawermenu" translatable="false">گزارش</string>
+    <string name="reporting_title" translatable="false">گزارش گیری</string>
+    <string name="reporting_noemployee_error" translatable="false">در حال حاضر به دلیل عدم وجود کارمند در واحد شما، امکان گزارش گیری وجود ندارد</string> <!-- changed  -->
+    <string name="employee_select_title" translatable="false">انتخاب کارمند</string>
+    <string name="mainreport_period_type_title" translatable="false">نوع بازه زمانی:</string>
+    <string name="monthly_report_title" translatable="false">ماهانه</string>
+    <string name="special_report_title" translatable="false">سفارشی</string>
+    <string name="select_month_title" translatable="false">انتخاب ماه</string>
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <string name="report_summary_title" translatable="false">گزارش خلاصه</string>
+    <string name="report_special_title" translatable="false">گزارش تفصیلی</string>
+    <string name="select_employee_msg" translatable="false">لطفا یک کارمند انتخاب کنید</string>
+    <string name="select_month_msg" translatable="false">لطفا ابتدا ماه مورد نظر را انتخاب کنید</string>
+    <string name="select_date_range_msg" translatable="false">لطفا ابتدا، محدوده تاریخ مورد نظر را انتخاب کنید</string>
+    <string name="end_less_start" translatable="false">تاریخ پایان نباید قبل از تاریخ شروع باشد</string> <!-- changed  -->
+    <!--NO_NEED-->
+
+    <!-- گزارش خلاصه با بازه زمانی ماهانه -->
+    <string name="report_summary_title2" translatable="false">گزارش خلاصه</string>
+    <string name="employee_title3" translatable="false">نام کارمند:</string> <!-- changed  -->
+    <!--NOT_DEFINED-->
+    <string name="report_total_shifttime_title" translatable="false">مجموع ساعات طول شیفت:</string>
+    <string name="report_total_workedtime_title" translatable="false">مجموع ساعات کارکرد:</string>
+    <string name="report_total_delay_title" translatable="false">مجموع ساعات تاخیر در ورود:</string>
+    <string name="report_speedexit_title" translatable="false">مجموع ساعات تعجیل در خروج:</string>
+    <string name="report_total_absence_title" translatable="false">مجموع ساعات غیبت:</string>
+    <string name="report_total_overtime_title" translatable="false">مجموع ساعات اضافه کار:</string>
+    <string name="report_total_mission_title" translatable="false">مجموع ساعات ماموریت:</string>
+    <string name="report_total_missionday_title" translatable="false">مجموع روزهای ماموریت:</string>
+    <string name="report_total_hourlyvac_titla" translatable="false">مجموع ساعات مرخصی ساعتی:</string>
+    <string name="report_totalvacday_title" translatable="false">مجموع روزهای مرخصی:</string>
+    <!--NOT_DEFINED-->
+
+    <!-- گزارش تفصیلی با بازه زمانی ماهانه -->
+    <string name="report_special_title2" translatable="false">گزارش تفصیلی</string>
+    <string name="employee_title4" translatable="false">نام کارمند: </string> <!-- changed  -->
+    <string name="report_monthyear_btn" translatable="false">ماه /سال</string>
+    <string name="total_worktime_title" translatable="false">جمع کارکرد</string>
+    <string name="detailed_report_row_attendances_item" translatable="false">تا</string>
+
+    <!-- گزارش خلاصه با بازه زمانی سفارشی -->
+    <string name="report_summary_title3" translatable="false">گزارش خلاصه</string>
+    <string name="employee_title2" translatable="false">نام کارمند</string> <!-- changed  -->
+    <string name="summery_report_selected_from_date" translatable="false">از تاریخ</string>
+    <string name="summery_report_selected_to_date" translatable="false">تا تاریخ</string>
+    <string name="report_total_shifttime_title2" translatable="false">مجموع ساعات طول شیفت:</string>
+    <string name="report_total_workedtime_title2" translatable="false">مجموع ساعات کارکرد:</string>
+    <string name="report_total_delay_title2" translatable="false">مجموع ساعات تاخیر در ورود:</string>
+    <string name="report_speedexit_title2" translatable="false">مجموع ساعات تعجیل در خروج:</string>
+    <string name="report_total_absence_title2" translatable="false">مجموع ساعات غیبت:</string>
+    <string name="report_total_overtime_title2" translatable="false">مجموع ساعات اضافه کار:</string>
+    <string name="report_total_mission_title2" translatable="false">مجموع ساعات ماموریت:</string>
+    <string name="report_total_missionday_title2" translatable="false">مجموع روزهای ماموریت:</string>
+    <string name="report_total_hourlyvac_titla2" translatable="false">مجموع ساعات مرخصی ساعتی:</string>
+    <string name="report_totalvacday_title2" translatable="false">مجموع روزهای مرخصی:</string>
+    <!--NOT_DEFINED-->
+
+    <!-- گزارش تفصیلی با بازه زمانی سفارشی -->
+    <string name="report_special_title3" translatable="false">گزارش تفصیلی</string>
+    <string name="employee_title5" translatable="false">نام کارمند:</string> <!-- changed  -->
+    <string name="detailed_report_selected_from_date" translatable="false">از تاریخ</string>
+    <string name="detailed_report_selected_to_date" translatable="false">تا تاریخ</string>
+    <string name="total_worktime_title2" translatable="false">جمع کارکرد</string>
+    <string name="detailed_report_row_attendances_item2" translatable="false">تا</string>
+
+    <!-- درخواست ها -->
+    <string name="request_title_drawermenu" translatable="false">درخواست ها</string> <!-- changed  -->
+    <string name="request_title_page_title" translatable="false">درخواست ها</string> <!-- changed  -->
+    <string name="leave_attendance_title" translatable="false">مرخصی</string>
+    <string name="mission_attendance_title" translatable="false">ماموریت</string>
+    <string name="request_state_accepted_title" translatable="false">تایید شده</string>
+    <string name="request_state_rejected_title" translatable="false">تایید نشده</string>
+
+    <!-- ویرایش مرخصی -->
+    <string name="leave_check_title" translatable="false">درخواست مرخصی روزانه</string> <!-- changed  -->
+    <string name="employee_title6" translatable="false">کارمند:</string>
+    <string name="leave_type_title" translatable="false">نوع مرخصی:</string>
+    <string name="send_request_date_title" translatable="false">تاریخ ارسال درخواست:</string>
+    <string name="leave_req_date_title" translatable="false">تاریخ درخواست مرخصی:</string>
+    <string name="status_title22" translatable="false">وضعیت:</string>
+    <string name="request_state_insert_title" translatable="false">ثبت شده</string>
+    <string name="request_state_accepted_title2" translatable="false">تایید شده</string>
+    <string name="request_state_rejected_title2" translatable="false">تایید نشده</string>
+    <string name="employee_descript_title" translatable="false">توضیحات کارمند:</string>
+    <string name="descript_title2" translatable="false">توضیحات مدیر:</string> <!-- changed  -->
+    <string name="accept_btn2" translatable="false">تایید</string>
+    <string name="reject_request_title" translatable="false">رد درخواست</string>
+    <string name="save_changes_msg3" translatable="false">عملیات با موفقیت انجام شد</string>
+
+    <!-- افزودن مرخصی -->
+    <!--NOT_DEFINED-->
+    <string name="employee_select_title2" translatable="false">انتخاب کارمند</string>
+    <string name="leave_type_title2" translatable="false"> نوع مرخصی </string>
+    <string name="leave_date_title" translatable="false">تاریخ مرخصی درخواستی</string> <!-- changed  -->
+    <string name="descript_title3" translatable="false">توضیحات</string>
+    <string name="request_manager_btn" translatable="false"> ثبت و تایید</string>
+    <string name="select_leave_date_start" translatable="false">لطفا تاریخ مرخصی را تعیین کنید</string>
+    <string name="select_leave_type_start" translatable="false">لطفا نوع مرخصی را تعیین کنید</string>
+    <string name="select_employee_msg2" translatable="false">لطفا یک کارمند انتخاب کنید</string>
+    <string name="add_request_success_toast" translatable="false">عملیات با موفقیت انجام شد</string>
+
+    <!-- ویرایش ماموریت -->
+    <string name="mission_check_title" translatable="false">درخواست ماموریت</string> <!-- changed  -->
+    <string name="employee_title" translatable="false">نام کارمند:</string> <!-- changed  -->
+    <string name="send_request_date_title2" translatable="false">تاریخ ارسال درخواست:</string>
+    <string name="mission_date_title2" translatable="false">تاریخ ماموریت درخواستی:</string>
+    <string name="status_title23" translatable="false">وضعیت:</string>
+    <string name="request_state_insert_title2" translatable="false">ثب شده</string>
+    <string name="request_state_accepted_title3" translatable="false">تایید شده</string>
+    <string name="request_state_rejected_title3" translatable="false">تایید نشده</string>
+    <string name="employee_descript_title2" translatable="false">توضیحات کارمند:</string>
+    <string name="descript_title4" translatable="false">توضیحات مدیر:</string>
+    <string name="accept_btn3" translatable="false">تایید</string>
+    <string name="reject_request_title2" translatable="false">رد درخواست</string>
+    <string name="save_changes_msg4" translatable="false">عملیات با موفقیت انجام شد</string>
+
+    <!-- افزودن ماموریت -->
+    <!--NOT_DEFINED-->
+    <string name="employee_select_title3" translatable="false">انتخاب کارمند</string>
+    <string name="mission_date_title" translatable="false">تاریخ ماموریت درخواستی</string>
+    <string name="descript_title" translatable="false">توضیحات</string>
+    <!--NOT_DEFINED-->
+    <string name="select_leave_date_start2" translatable="false">لطفا تاریخ مرخصی را تعیین کنید</string>
+    <string name="select_employee_msg3" translatable="false">لطفا یک کارمند انتخاب کنید</string>
+    <!--NOT_DEFINED-->
+
+    <!-- ثبت ورود و خروج -->
+    <string name="attendance_title_drawermenu" translatable="false">ثبت ورود و خروج</string> <!-- changed  -->
+    <string name="attendance_insert_page_title" translatable="false">ثبت ورود و خروج</string>
+    <string name="enter_title_btn" translatable="false">ورود</string>
+    <string name="exit_title_btn" translatable="false">خروج</string>
+    <string name="normal_attendance_title" translatable="false">عادی</string>
+    <string name="leave_attendance_title2" translatable="false">مرخصی</string>
+    <string name="mission_attendance_title2" translatable="false">ماموریت</string>
+    <string name="access_denied_msg" translatable="false">برای فعال سازی ثبت ورود و خروج از تنظیمات اقدام کنید</string> <!-- changed  --> <!-- فقط اینجا استفاده شد  -->
+
+    <!-- صفحه دوم ثبت ورود  -->
+    <string name="attendance_insert_page_title2" translatable="false">ثبت ورود و خروج</string>
+    <!--NOT_DEFINED-->
+    <string name="connect_toding_title" translatable="false">اتصال به دینگ</string>
+    <string name="net_access_check_title" translatable="false">بررسی ارتباط با شبکه(اینترنت)</string>
+    <string name="success_insert_title" translatable="false">ثبت عملیات در سرور</string>
+
+    <!-- صفحه دوم ثبت خروج  -->
+    <!--NOT_DEFINED-->
+    <string name="connect_toding_title2" translatable="false">اتصال به دینگ</string>
+    <string name="net_access_check_title2" translatable="false">بررسی ارتباط با شبکه(اینترنت)</string>
+    <string name="success_insert_title3" translatable="false">ثبت عملیات در سرور</string>
+
+    <!-- نمایش کیو آر کد فعالسازی کارمند -->
+    <string name="active_employee_qrcode_drawer" translatable="false">نمایش کیوآرکد فعال‌سازی کارمند</string> <!-- changed  -->
+    <string name="active_employee_qrcode_page_title" translatable="false">کیوآرکد فعال‌سازی کارمند</string> <!-- changed  -->
+    <string name="qrcodeshower_description" translatable="false">کیوآرکد مورد نیاز برای فعال‌سازی حساب کارمند</string> <!-- changed  -->
+
+    <!-- افزودن دستگاه دینگ -->
+    <string name="addding_title_drawermenu" translatable="false">افزودن دستگاه دینگ</string>
+    <string name="connect_ding_title_frag" translatable="false">اتصال به دستگاه دینگ</string>
+    <string name="device_qrcode_message" translatable="false">جهت فعال سازی و اتصال به دستگاه دینگ، کیوآرکد درج شده بر روی کارت اشتراک داخل جعبه دستگاه را اسکن کنید</string>
+    <string name="qrcode_scan" translatable="false">اسکن کیوآرکد</string>
+
+    <!-- رمز دستگاه دینگ -->
+    <string name="connect_ding_page_title" translatable="false">"رمز دستگاه دینگ"</string> <!-- changed  -->
+    <string name="enter_device_password" translatable="false">پس از خراشیدن پوشش اسکرچ کارت اشتراک، رمز دستگاه را وارد کنید</string>
+    <string name="next_step_btn" translatable="false">مرحله بعدی</string>
+    <string name="confirmcode_sixno_msg" translatable="false">رمز دستگاه باید ۶ رقم باشد</string> <!-- changed  -->
+    <string name="register_action_denied_msg" translatable="false">کیوآرکد و یا رمز دستگاه خود را کنترل کنید</string> <!-- changed  -->
+
+    <!-- تکمیل اطلاعات دستگاه دینگ  -->
+    <string name="get_unit_info_page_title" translatable="false">تکمیل اطلاعات</string>
+    <!--NO_NEED-->
+    <string name="state_title2" translatable="false">استان</string>
+    <!--NO_NEED-->
+    <string name="city_title2" translatable="false">شهر </string>
+    <!--NO_NEED-->
+    <string name="category_title" translatable="false">دسته بندی </string>
+    <!--NO_NEED-->
+    <string name="job_title" translatable="false">کسب و کار </string>
+    <!--NO_NEED-->
+    <string name="type_title" translatable="false">نوع </string>
+    <string name="unit_name_title" translatable="false">نام کسب و کار</string>
+    <string name="register_button3" translatable="false">ثبت شیفت</string>
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <string name="select_state_msg" translatable="false">لطفا استان خود را انتخاب کنید</string>
+    <string name="select_city_msg" translatable="false">لطفا شهر خود را انتخاب کنید</string>
+    <string name="select_category_msg" translatable="false">لطفا دسته بندی را انتخاب کنید</string>
+    <string name="select_job_msg" translatable="false">لطفا کسب و کار را انتخاب کنید</string>
+    <string name="select_type_msg" translatable="false">لطفا نوع را انتخاب کنید</string>
+    <string name="select_unitname_msg" translatable="false">لطفا نام کسب و کار خود را وارد کنید</string>
+    <string name="register_action_denied_msg2" translatable="false">این دستگاه قبلا توسط کاربر دیگری ثبت شده است</string> <!-- changed  -->
+
+    <!-- بازبینی اطلاعات دستگاه دینگ -->
+    <string name="confirm_unit_info_page_title" translatable="false">بازبینی اطلاعات</string>
+    <string name="state_title" translatable="false">استان:</string>
+    <string name="city_title" translatable="false">شهر:</string>
+    <string name="category_title2" translatable="false">دسته بندی:</string>
+    <string name="job_title2" translatable="false">کسب و کار:</string>
+    <string name="type_title2" translatable="false">نوع:</string>
+    <string name="unitname_title" translatable="false">نام کسب و کار:</string>
+    <string name="accept_btn4" translatable="false">تایید</string>
+    <string name="correct_btn2" translatable="false">اصلاح</string>
+
+    <!-- ثبت با موفقیت دستگاه دینگ -->
+    <string name="register_ding_page_title" translatable="false">ثبت دستگاه دینگ</string>
+    <string name="add_ding_final" translatable="false">مراحل فعال سازی سامانه دینگ %1$s با موفقیت به اتمام رسید</string><!-- واحد اضافه شود --> <!-- changed  -->
+    <string name="okregister_btn" translatable="false">تایید</string>
+
+    <!-- خروج برنامه -->
+    <string name="exit_msg_txt" translatable="false">آیا برای خروج از اپلیکیشن اطمینان دارید؟</string>
+    <string name="yes_title4" translatable="false">بله</string>
+    <string name="no_title4" translatable="false">خیر</string>
+
+    <!-- منو  -->
+    <!--NO_NEED-->
+
+    <!-- راهنمای اپلیکیشن -->
+    <string name="save_changes_msg5" translatable="false">عملیات با موفقیت انجام شد</string>
+    <string name="coach_skip" translatable="false"> لغو راهنما</string>
+    <string name="active_node_drawer_guid" translatable="false">امکان انتخاب کسب و کارهای دیگر شما</string>
+    <string name="logout_drawer_guid" translatable="false">امکان خروج از حساب کاربری و انتقال به بخش ثبت نام اپلیکیشن</string>
+    <!--NOT_DEFINED-->
+    <string name="live_drawer_guid" translatable="false">نمایش لیست وضعیت لحظه ای ورود، خروج و حضور کارکنان</string>
+    <string name="employee_drawer_guid" translatable="false">بخش تعریف و نمایش لیست کارکنان مجموعه</string>
+    <string name="report_drawer_guid" translatable="false">بخش اخذ گزارشات ورود، خروج و ساعات کاری کارکنان در بازه های زمانی مشخص</string>
+    <string name="request_drawer_guid2" translatable="false">نمایش لیست درخواست های مرخصی و ماموریت کارکنان</string>
+    <string name="attendance_drawer_guid" translatable="false">بخش اصلی اپلیکیشن برای ثبت ورود و خروج شما</string>
+    <string name="addding_drawer_guid" translatable="false">افزودن دستگاه دینگ جدید</string>
+    <string name="setting_drawer_guid" translatable="false">نمایش سایر امکانات و گزینه های کاربردی اپلیکیشن</string>
+    <!--NO_NEED-->
+
+    <!-- راهنمای اپلیکیشن وضعیت لحظه ای -->
+    <string name="refresh_live_guid" translatable="false">امکان به‌روز رسانی لیست وضعیت لحظه ای کارکنان</string>
+    <string name="list_live_guid" translatable="false">لیست آخرین وضعیت ورود، خروج و حضور کارکنان</string>
+    <string name="drawermenu_live_guid" translatable="false">مشاهده منوی اصلی برنامه</string>
+
+    <!-- راهنمای اپلیکیشن کارکنان -->
+    <string name="employee_list_guid" translatable="false">نمایش لیست کارکنان مجموعه</string>
+    <string name="employee_add_guid" translatable="false">امکان تعریف کارمند جدید و افزودن به لیست کارکنان</string>
+    <string name="refresh_employee_add_guid" translatable="false">امکان به‌روز رسانی لیست کارکنان</string>
+
+    <!-- راهنمای اپلیکیشن شیفت -->
+    <string name="shift_list_guid" translatable="false">نمایش لیست شیفت های تعریف شده در اپلیکیشن</string>
+    <string name="refresh_shift_list_guid" translatable="false">امکان به‌روز رسانی لیست شیفت ها</string>
+    <string name="shift_add_guid" translatable="false">امکان تعریف شیفت کاری جدید در اپلیکیشن</string>
+
+    <!-- راهنمای اپلیکیشن گزارش ها -->
+    <string name="employee_report_guid" translatable="false">انتخاب کارمند جهت مشاهده گزارش</string>
+    <string name="type_report_guid" translatable="false">انتخاب نوع گزارش</string>
+    <string name="time_report_guid" translatable="false">انتخاب زمان گزارش</string>
+    <string name="all_report_guid" translatable="false">نمایش گزارش ریز کارکرد به تفکیک روز در بازه زمانی انتخاب شده</string>
+    <string name="spec_report_guid" translatable="false">نمایش گزارش کلی در بازه زمانی انتخاب شده</string>
+
+    <!-- راهنمای اپليکيشن درخواست ها -->
+    <string name="leave_title_guid" translatable="false">نمایش لیست درخواست های مرخصی ارسال شده به مدیر</string>
+    <string name="mission_title_guid" translatable="false">نمایش لیست درخواست های ماموریت ارسال شده به مدیر</string>
+    <string name="request_coach_leave_add" translatable="false">امکان ثبت درخواست مرخصی</string>
+    <string name="request_coach_mission_add" translatable="false">امکان ثبت درخواست ماموریت</string>
+
+    <!--  خروج از حساب کاربری -->
+    <string name="logout_confirm_msg" translatable="false">آیا مایل به خروج از حساب کاربری خود هستید؟</string>
+    <string name="yes_title5" translatable="false">بله</string>
+    <string name="no_title5" translatable="false">خیر</string>
+
+    <!-- تعیین کاربری no_node -->
+    <string name="select_one" translatable="false">لطفا یکی از گزینه ها را انتخاب کنید.</string>
+    <string name="has_ding" translatable="false">کارمند \n (کاربر سامانه)</string>
+    <string name="have_ding_btn" translatable="false">صاحب کسب و کار\n (مدیر سامانه)</string>
+    <string name="want_ding_btn" translatable="false">خرید دستگاه دینگ</string>
+    <string name="change_number_title" translatable="false">تغییر شماره تلفن همراه</string>
+
+    <!-- خرید دستگاه دینگ -->
+    <string name="want_ding_btn2" translatable="false">خرید دستگاه دینگ</string>
+    <string name="connect_customer_btn" translatable="false">درخواست تماس با شما</string>
+    <string name="connect_website_btn" translatable="false">خرید اینترنتی از myding.ir</string>
+    <string name="buy_request_send_msg" translatable="false">درخواست شما در سامانه ثبت گردید، کارشناسان ما در اسرع وقت با شما تماس خواهند گرفت</string>
+    <string name="request_denied_msg" translatable="false">از زمان آخرین درخواست شما کمتر از یک دقیقه گذشته است، لطفا کمی بعد دوباره سعی کنید</string>
+
+    <!-- تکمیل اطلاعات دستگاه دینگ  جدید -->
+    <!--<string name="get_unit_info_page_title2" translatable="false">تکمیل اطلاعات</string>-->
+    <!--NO_NEED-->
+    <!--<string name="state_title2" translatable="false">استان</string>-->
+    <!--NO_NEED-->
+    <!--<string name="city_title2" translatable="false">شهر </string>-->
+    <!--NO_NEED-->
+    <!--<string name="category_title" translatable="false">دسته بندی </string>-->
+    <!--NO_NEED-->
+    <!--<string name="job_title" translatable="false">کسب و کار </string>-->
+    <!--NO_NEED-->
+    <!--<string name="type_title" translatable="false">نوع </string>-->
+    <!--<string name="unit_name_title" translatable="false">نام واحد</string>-->
+    <string name="your_name_title" translatable="false">نام</string>
+    <string name="your_last_name_title" translatable="false">نام خانوادگی </string>
+    <string name="gender_title5" translatable="false">جنسیت</string>
+    <string name="female_title6" translatable="false">زن</string>
+    <string name="male_title6" translatable="false">مرد</string>
+    <string name="register_button4" translatable="false">ثبت</string>
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--<string name="select_state_msg" translatable="false">لطفا استان خود را انتخاب کنید</string>-->
+    <!--<string name="select_city_msg" translatable="false">لطفا شهر خود را انتخاب کنید</string>-->
+    <!--<string name="select_category_msg" translatable="false">لطفا دسته بندی را انتخاب کنید</string>-->
+    <!--<string name="select_job_msg" translatable="false">لطفا کسب و کار را انتخاب کنید</string>-->
+    <!--<string name="select_type_msg" translatable="false">لطفا نوع را انتخاب کنید</string>-->
+    <!--<string name="select_unitname_msg" translatable="false">لطفا نام واحد را وارد کنید</string>-->
+    <string name="select_name_msg" translatable="false">لطفا نام خود را وارد کنید</string>
+    <string name="select_lastname_msg" translatable="false">لطفا نام خانوادگی خود را وارد کنید</string>
+    <string name="select_gender_msg3" translatable="false">لطفا جنسیت را انتخاب کنید</string>
+    <string name="register_action_denied_msg3" translatable="false">این دستگاه قبلا ثبت شده است</string>
+
+    <!-- بازبینی اطلاعات دستگاه دینگ جدید -->
+    <!--<string name="confirm_unit_info_page_title" translatable="false">بازبینی اطلاعات</string>-->
+    <!--<string name="state_title" translatable="false">استان:</string>-->
+    <!--<string name="city_title" translatable="false">شهر:</string>-->
+    <!--<string name="category_title2" translatable="false">دسته بندی:</string>-->
+    <!--<string name="job_title2" translatable="false">کسب وکار:</string>-->
+    <!--<string name="type_title2" translatable="false">نوع:</string>-->
+    <!--<string name="unitname_title" translatable="false">نام واحد:</string>-->
+    <string name="yourname_title" translatable="false">نام:</string>
+    <string name="yourlastname_title" translatable="false">نام خانوادگی:</string>
+    <string name="gender_title6" translatable="false">جنسیت:</string>
+    <string name="female_title7" translatable="false">زن</string>
+    <string name="male_title7" translatable="false">مرد</string>
+    <string name="accept_btn5" translatable="false">تایید</string>
+    <string name="correct_btn3" translatable="false">اصلاح</string>
+
+    <!-- عکس پروفایل -->
+    <string name="telegram_setting_title_pagetitle" translatable="false">دریافت تصویر کاربری تلگرام شما</string> <!-- changed  -->
+    <string name="get_telegram_msg" translatable="false">آیا مایلید از عکس حساب کاربری تلگرام شما در حساب کاربری دینگ استفاده شود؟</string>
+    <string name="yes_title6" translatable="false">بله</string>
+
+
+    <!-- ورود به سامانه -->
+    <string name="welcome_title_two" translatable="false">سامانه حضور و غیاب دینگ</string>
+    <string name="pager_title2" translatable="false">کاربر گرامی به سامانه حضور و غیاب آنلاین دینگ خوش آمدید.</string>
+    <string name="pager_title3" translatable="false">ثبت ورود و خروج</string>
+    <string name="pager_title4" translatable="false">امکان حضور و غیاب کارکنان به وسیله موبایل اپلیکیشن دینگ، قابل نصب بر روی تلفن همراه هوشمند</string>
+    <string name="pager_title5" translatable="false">شیفت و ساعت کاری</string>
+    <string name="pager_title6" translatable="false">امکان تعریف شیفت های کاری مختلف و محاسبه ساعات کاری کارکنان از طریق موبایل اپلیکیشن</string>
+    <string name="pager_title7" translatable="false">گزارش گیری آنلاین</string>
+    <string name="pager_title8" translatable="false">امکان گزارش گیری آنلاین و لحظه ای از تمامی رویدادها، مانند ساعات کارکرد کارکنان، ورود و خروج ها، کسری و اضافه کار و ...</string>
+    <string name="pager_title10" translatable="false">سریع، آسان، ارزان</string>
+    <string name="pager_title11" translatable="false">استفاده از دینگ بسیار سریع و آسان بوده و نسبت به محصولات مشابه بسیار ارزان تر و با صرفه می باشد</string>
+    <string name="pager_button" translatable="false">ورود به سامانه</string>
+
+    <!-- صفحه شماره همراه -->
+    <string name="enter_mobile_title2" translatable="false">شماره تلفن همراه خود را وارد کنید.</string>
+    <string name="enter_mobile_title3" translatable="false">پیامکی حاوی کد فعال سازی، برای شما ارسال می شود.</string>
+    <string name="condition_txt" translatable="false"><a href="test">قوانین و شرایط استفاده</a> از سامانه دینگ را بصورت کامل مطالعه نموده‌ام.</string>
+    <!--NOT_DEFINED-->
+    <!--NOT_DEFINED-->
+    <string name="send_confirm_btn" translatable="false">پذیرش قوانین و ادامه</string>
+    <string name="select_tos_msg" translatable="false">پذیرش قوانین و شرایط استفاده از سامانه دینگ الزامی می باشد</string>
+    <string name="mobile_insert_msg" translatable="false">لطفا شماره تلفن همراه خود را وارد کنید</string>
+
+    <!-- تایید شماره تلفن همراه -->
+    <string name="getconfirm_title1" translatable="false">تایید شماره تلفن همراه</string>
+    <string name="getconfirm_title2" translatable="false">لطفا کد ۴ رقمی پیامک شده به شماره %1$s را وارد کنید</string> <!-- changed  -->
+    <string name="wrong_number" translatable="false">تغییر شماره تلفن وارد شده</string>
+    <string name="resend_sms" translatable="false">ارسال دوباره پیامک فعال سازی</string>
+    <!--<string name="accept_btn" translatable="false">تایید</string>-->
+    <string name="confirmcode_no_msg" translatable="false">لطفا کد فعال سازی را به صورت کامل وارد کنید</string>
+
+    <!-- بررسی مجدد -->
+    <string name="employee_waitpage_title" translatable="false">در انتظار تعریف</string>
+    <string name="employee_wait_title2" translatable="false">شما هنوز در سامانه دینگ تعریف نشده اید. لطفا با مدیر خود تماس بگیرید.</string>
+    <string name="recheck_btn" translatable="false">بررسی مجدد</string>
+
+    <!-- پذیرش ثبت نام -->
+    <string name="male_title8" translatable="false">آقای</string>
+    <string name="female_title8" translatable="false">خانم</string>
+    <string name="employee_accept_page_message" translatable="false">شما در لیست حضور و غیاب سامانه دینگ %1$s %2$s  ثبت شده اید.</string> <!-- changed  -->
+    <string name="accept_employee_btn" translatable="false">می پذیرم</string>
+    <string name="dontaccept_employee_btn" translatable="false">نمی پذیرم</string>
+
+    <!-- خوش آمدید -->
+    <string name="welcome_msg" translatable="false">خوش آمدید</string>
+    <string name="male_title9" translatable="false">آقای</string>
+    <string name="female_title9" translatable="false">خانم</string>
+    <string name="success_employee_accept_page_message" translatable="false">شما با موفقیت در لیست حضور و غیاب سامانه دینگ %1$s %2$s  ثبت شده اید.</string>
+    <string name="ok_btn" translatable="false">متوجه شدم</string>
+
+    <!-- صفحه ورود و خروج -->
+    <!--<string name="attendance_insert_page_title" translatable="false">ثبت ورود و خروج</string>-->
+    <!--<string name="enter_title" translatable="false">ورود</string>-->
+    <!--<string name="exit_title" translatable="false">خروج</string>-->
+    <!--<string name="normal_attendance_title" translatable="false">عادی</string>-->
+    <!--<string name="leave_attendance_title" translatable="false">مرخصی</string>-->
+    <!--<string name="mission_attendance_title" translatable="false">ماموریت</string>-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <!--NO_NEED-->
+    <string name="attendancemain_last_action_label" translatable="false">در ساعت</string>
+
+    <!-- ثبت ورود -->
+    <!--<string name="attendance_insert_page_title" translatable="false">ثبت ورود و خروج</string>-->
+    <!--NOT_DEFINED-->
+    <!--<string name="connect_toding_title" translatable="false">اتصال به دینگ</string>-->
+    <!--<string name="net_access_check_title" translatable="false">بررسی ارتباط با شبکه (اینترنت)</string>-->
+    <!--<string name="success_insert_title" translatable="false">ثبت عملیات در سرور</string>-->
+    <!--NO_NEED-->
+    <string name="notrange_onconnect_ding_msg" translatable="false">شما در محدوده دستگاه دینگ قرار ندارید</string>
+    <!--<string name="okemployee_btn" translatable="false">تایید</string>-->
+    <!--NO_NEED-->
+    <string name="net_error_result" translatable="false">متاسفانه اتصال شما به اینترنت برقرار نیست. جهت ثبت  %1$s خود الزاما از طریق پیامک اقدام کنید. پس از ارسال موفقیت آمیز نتیجه برای شما پیامک خواهد شد.</string>
+    <!--<string name="okemployee_btn" translatable="false">ارسال پیامک</string>-->
+    <!--NO_NEED  دکمه لغو افزوده شود-->
+    <!--NO_NEED-->
+    <string name="server_error_result" translatable="false">متاسفانه اتصال شما به سرور برقرار نیست. جهت ثبت  %1$s خود الزاما از طریق پیامک اقدام کنید. پس از ارسال موفقیت آمیز نتیجه برای شما پیامک خواهد شد.</string>
+    <!--<string name="okemployee_btn" translatable="false">ارسال پیامک</string>-->
+    <string name="cancel_btn_dialog" translatable="false">لغو</string>
+    <!--NO_NEED-->
+    <string name="success_result" translatable="false">%4$s شما در روز %1$s %2$s  ساعت %3$s با موفقیت ثبت شد</string>
+    <!--<string name="okemployee_btn" translatable="false">تایید</string>-->
+
+    <!-- ثبت خروج -->
+    <!--<string name="attendance_insert_page_title" translatable="false">ثبت ورود و خروج</string>-->
+    <!--NOT_DEFINED-->
+    <!--NO_NEED-->
+    <!--NOT_DEFINED-->
+    <string name="okemployee_btn" translatable="false">تایید</string>
+
+    <!-- شيفت های من -->
+    <!--<string name="shift_title" translatable="false">شیفت</string>-->
+    <string name="shift_title_drawermenu" translatable="false">شیفت های من</string>
+    <string name="no_data_available_error_msg" translatable="false">اطلاعاتی  برای این مورد موجود نمی باشد.</string>
+    <!--"MyShift_noShiftExistLabel"="شما در حال حاضر شيفتی نداريد.";--> <!-- changed  --><!-- اعمال شود  -->
+    <!--<string name="sat_day_title" translatable="false">شنبه</string>-->
+    <!--<string name="sun_day_title" translatable="false">یکشنبه</string>-->
+    <!--<string name="mon_day_title" translatable="false">دوشنبه</string>-->
+    <!--<string name="thu_day_title" translatable="false">سه شنبه</string>-->
+    <!--<string name="wed_day_title" translatable="false">چهارشنبه</string>-->
+    <!--<string name="tus_day_title" translatable="false">پنجشنبه</string>-->
+    <!--<string name="fri_day_title" translatable="false">جمعه</string>-->
+    <string name="start_time_title" translatable="false">ساعت شروع: </string>
+    <string name="end_time_title" translatable="false">ساعت پایان :</string>
+    <!--<string name="holiday_checkbox" translatable="false">تعطیل</string>-->
+
+    <!-- درخواست ها -->
+    <!--<string name="request_title_drawermenu" translatable="false">درخواست ها</string>-->
+    <!--<string name="leave_attendance_title" translatable="false">مرخصی</string>-->
+    <!--<string name="mission_attendance_title" translatable="false">ماموریت</string>-->
+    <string name="empty_mission_msg" translatable="false">هیچ درخواست ماموریتی ثبت نشده است</string>
+    <string name="empty_leave_msg" translatable="false">هیچ درخواست مرخصی ثبت نشده است</string>
+
+    <!-- درخواست مرخصی -->
+    <string name="add_leave_page_title" translatable="false">درخواست مرخصی</string>
+    <!--<string name="leave_type_title2" translatable="false"> نوع مرخصی </string>-->
+    <!--<string name="leave_date_title" translatable="false">تاریخ درخواست مرخصی</string>-->
+    <!--<string name="descript_title" translatable="false">توضیحات</string>-->
+    <string name="request_form_save" translatable="false">ثبت</string>
+    <!--NOT_DEFINED-->
+    <!--<string name="request_state_accepted_title" translatable="false">تایید شده</string>-->
+    <!--<string name="request_state_rejected_title" translatable="false">تایید نشده</string>-->
+    <!--<string name="select_leave_date_start" translatable="false">لطفا تاریخ مرخصی را تعیین کنید</string>-->
+
+    <!-- درخواست ماموریت -->
+    <string name="add_mission_page_title" translatable="false">درخواست ماموریت</string>
+    <!--<string name="mission_date_title" translatable="false">تاریخ درخواست ماموریت</string>-->
+    <!--<string name="descript_title" translatable="false">توضیحات</string>-->
+    <!--NOT_DEFINED-->
+    <!--NOT_DEFINED-->
+    <!--<string name="request_state_accepted_title" translatable="false">تایید شده</string>-->
+    <!--<string name="request_state_rejected_title" translatable="false">تایید نشده</string>-->
+
+    <!-- راهنمای اپلیکیشن -->
+    <!--<string name="save_changes_msg" translatable="false">عملیات با موفقیت انجام شد</string>-->
+    <!--NOT_DEFINED-->
+    <!--<string name="logout_drawer_guid" translatable="false">امکان خروج از حساب کاربری</string>-->
+    <!--<string name="attendance_drawer_guid" translatable="false">بخش اصلی اپلیکیشن برای ثبت ورود و خروج شما</string>-->
+    <!--<string name="report_drawer_guid" translatable="false">بخش اخذ گزارشات ورود، خروج و ساعات کاری کارکنان در بازه های زمانی مشخص</string>-->
+    <string name="shift_drawer_guid" translatable="false">مشاهده شیفت های کاری تعیین شده برای شما</string>
+    <!--<string name="request_drawer_guid2" translatable="false">نمایش لیست درخواست های مرخصی و ماموریت کارکنان</string>-->
+    <string name="about_drawer_guid" translatable="false">توضیحات مربوط به سامانه دینگ</string>
+    <!--<string name="setting_drawer_guid" translatable="false">نمایش سایر امکانات و گزینه های کاربردی اپلیکیشن</string>-->
+    <!--NO_NEED-->
+    <!--NOT_DEFINED-->
+    <!--NOT_DEFINED-->
+
+    <!-- راهنمای اپلیکیشن ورود و خروج -->
+    <string name="info_attendance_guid" translatable="false">بخش نمایش تاریخ، ساعت، موقعیت و آب و هوا</string>
+    <string name="enter_attendance_guid" translatable="false">امکان ثبت ورود به محل کار با کشیدن دکمه به سمت راست</string>
+    <string name="exit_attendance_guid" translatable="false">امکان ثبت خروج از محل کار با کشیدن دکمه به سمت چپ</string>
+    <string name="type_attendance_guid" translatable="false">امکان انتخاب نوع ورود و خروج شما</string>
+
+    <!-- راهنمای اپليکيشن درخواست ها -->
+    <!--<string name="leave_title_guid" translatable="false">نمایش لیست درخواست های مرخصی ارسال شده به مدیر</string>-->
+    <!--<string name="mission_title_guid" translatable="false">نمایش لیست درخواست های ماموریت ارسال شده به مدیر</string>-->
+    <!--NOT_DEFINED-->
+    <!--NOT_DEFINED-->
+
+    <!-- راهنمای اپليکيشن گزارش ها -->
+    <!--<string name="employee_report_guid" translatable="false">انتخاب کارمند جهت مشاهده گزارش</string>-->
+    <!--<string name="type_report_guid" translatable="false">انتخاب نوع گزارش</string>-->
+    <!--<string name="time_report_guid" translatable="false">انتخاب زمان گزارش</string>-->
+    <!--<string name="all_report_guid" translatable="false">نمایش گزارش ریز کارکرد به تفکیک روز در بازه زمانی انتخاب شده</string>-->
+    <!--<string name="spec_report_guid" translatable="false">نمایش گزارش کلی در بازه زمانی انتخاب شده</string>-->
+
+    <!-- استرینگ های متناظر در چک اپلیکیشن ها -->
+    <string name="check_net_msg" translatable="false">بروز خطا در اتصال به سامانه</string>
+    <string name="try_again_msg" translatable="false">ارتباط شما با اینترنت برقرار نیست، لطفا مجددا سعی کنید.</string>
+
+    <!--ADD NEW STRING-->
+    <string name="setting_page_title" translatable="false">تنظیمات</string>
+    <string name="suppoer_btn_txt" translatable="false">پشتیبانی</string>
+    <string name="subshoft_item_starttime_title" translatable="false">ساعت شروع</string>
+    <string name="subshoft_item_endtime_title" translatable="false">ساعت پایان</string>
+    <string name="select_yeat_dialog_title" translatable="false">انتخاب سال</string>
+    <!--<string name="report_monthyear_btn" translatable="false">ماه /سال</string>-->
+    <string name="time_select_dialog_title" translatable="false">انتخاب زمان</string>
+    <string name="enter_mobile_page_title" translatable="false">ورود شماره تلفن همراه</string>
+    <string name="select_mission_date_start" translatable="false">لطفا تاریخ ماموریت را تعیین کنید</string>
+    <!--ONLY ANDROID-->
+    <string name="defaultButtonMinus" translatable="false">-</string>
+    <string name="defaultButtonPlus" translatable="false">+</string>
+    <string name="app_name">Ding</string>
+    <string name="navigation_drawer_open" translatable="false">Open navigation drawer</string>
+    <string name="navigation_drawer_close" translatable="false">Close navigation drawer</string>
+    <string name="get_all_key_from_server" translatable="false">Ding_MyAppSun_?@859431*45990@#</string>
+    <!-- NOT DEFINE IN FILE-->
+    <string name="attendance_title" translatable="false">ثبت ورود/مرخصی</string> <!--چک شود --><!-- changed  -->
+    <string name="mr_mrs_title" translatable="false">آقا/خانم</string>
+    <string name="add_employee_final_msg" translatable="false">شما در سامانه حضور وغیاب (عنوان کسب و کار عنوان واحد) تعریف شده اید.</string>
+    <string name="subshift_list_title" translatable="false">شیفت امروز</string>
+    <string name="live_subshift_empty_msg" translatable="false">هیچ ساعت کاری تعریف نشده است.</string>
+    <string name="live_employrr_empty_msg" translatable="false">ساعت ورود و خروج ثبت نشده است.</string>
+    <string name="employee_qrscan_title" translatable="false">جهت اتمام روند فعال سازی در سامانه حضور و غیاب، کیوآرکد فعال سازی مربوط به خود را در اپلیکیشن مدیر (منوی اصلی >> بخش پیشرفته) اسکن کنید.</string>
+    <string name="attendance_list_title" translatable="false">ورود و خروج های امروز</string>
+    <string name="reject_request" translatable="false">عدم پذیرش</string> <!-- changed  -->
+    <string name="phone_number_title" translatable="false">شماره تلفن همراه</string>
+    <string name="final_add_employee_msg" translatable="false">آقا/خانم نام به لیست کارمندان شما افزوده شد.</string>
+    <string name="remove_employee_title" translatable="false">قطع همکاری</string>
+
+    <string name="day_month_year_title" translatable="false">روز/ماه/سال</string>
+    <string name="report_isleave_title" translatable="false">مرخصی:</string>
+    <string name="report_ismission_title" translatable="false">ماموریت:</string>
+    <string name="request_leavemission_btn" translatable="false"> ثبت</string>
+    <string name="set_permission_msg" translatable="false">لطفا در قسمت تنظیمات گوشی تلفن همراه خود، مجوزهای دسترسی مربوط به اپلکیشن دینگ را تنظیم کنید. </string>
+    <string name="success_settings_change_msg" translatable="false">تنظیمات با موفقیت تغییر کرد.</string>
+    <string name="success_addemplyee_change_msg" translatable="false"> شما به عنوان کارمند در سامانه ثبت شدید.</string>
+    <string name="add_shift_error_msg" translatable="false">اطلاعات مربوط به شیفت وارد نشده است.</string>
+    <string name="change_phone_msg" translatable="false">آیا برای تغییر شماره تلفن همراه خود اطمینان داید؟</string>
+    <string name="set_enter_type_msg" translatable="false">لطفا نوع ورود را انتخاب کنید.</string>
+    <string name="set_exit_type_msg" translatable="false">لطفا نوع خروج را انتخاب کنید.</string>
+
+    <string name="addding_error_417" translatable="false">این اطلاعات قبلا ثبت شده است.</string> <!-- changed  -->
+    <string name="addding_error_406" translatable="false">داده های ورودی غیر قابل قبول است.</string>
+    <string name="addrequest_error_416" translatable="false">محدوده غیر مجاز</string>
+    <string name="lastdata_incomplete_msg" translatable="false">اطلاعات وارد شده قبلی کامل نیست. ابتدا اطلاعات قبلی را تکمیل کنید.</string>
+    <string name="process_denied_request_msg" translatable="false">امکان انجام این عملیات وجود ندارد</string>
+    <string name="access_denied_request_msg" translatable="false">شما مجاز به انجام این عملیات نمی باشید</string>
+    <string name="item_is_used_msg" translatable="false">این آیتم هم اکنون در حال استفاده می باشد.</string>
+    <string name="version_update_msg" translatable="false">نسخه جدیدی از سامانه دینگ منتشر شده است. لطفا جهت به‌روز رسانی اقدام کنید.</string>
+    <string name="version_update_notforce_msg" translatable="false">نسخه جدیدی از سامانه دینگ منتشر شده است. می توانید جهت به‌روز رسانی اقدام کنید.</string>
+    <string name="server_error_msg" translatable="false">خطا در اتصال به سرور</string>
+    <string name="starttime_insert_msg" translatable="false">لطفا ساعت شروع را وارد کنید.</string>
+    <string name="endtime_insert_msg" translatable="false">لطفا ساعت پایان را وارد کنید.</string>
+    <string name="start_time_reset_start" translatable="false">زمان شروع با دیگر ساعت های کاری تعریف شده، تداخل دارد.</string>
+    <string name="end_time_reset_start" translatable="false">زمان پایان با دیگر ساعت های کاری تعریف شده، تداخل دارد.</string>
+    <string name="lastday_withoutshift_start" translatable="false">برای روز قبل ساعت کاری تعریف نشده است.</string>
+    <string name="shift_such_lastday_msg" translatable="false">آیا برای دریافت اطلاعات روز قبل اطمینان دارید؟</string> <!-- changed  -->
+    <string name="select_end_time_start" translatable="false">ساعت پایان هنوز تعیین نشده است.</string>
+    <string name="permittedstart_incorrect_msg" translatable="false">ساعت شروع کسر کار در محدوده ساعت شروع و پایان نمی باشد.</string>
+    <string name="start_title" translatable="false">شروع</string>
+    <string name="select_startdate_title" translatable="false">انتخاب تاریخ شروع</string>
+    <string name="select_enddate_title" translatable="false">انتخاب تاریخ پایان</string>
+    <string name="turnon_gps_msg" translatable="false">برای دسترسی به این بخش، قابلیت جی پی اس گوشی تلفن همراه خود را فعال کنید.</string>
+    <string name="access_block_msg" translatable="false">شما برای دسترسی به این بخش مجاز نمی باشید.</string> <!-- changed  -->
+    <string name="error_onconnect_ding_msg" translatable="false">اتصال شما به دستگاه دینگ برقرار نمی شود.</string>
+    <string name="has_no_shift_title" translatable="false">شیفت ندارد</string>
+    <string name="resend_sms_msg" translatable="false">ارسال دوباره کد فعال سازی</string>
+    <string name="confirmcode_insert_msg" translatable="false">لطفا کد تایید خود را وارد کنید</string>
+    <string name="mobile_zero_msg" translatable="false">شماره تلفن همراه نباید با صفر شروع شود</string>
+    <string name="select_shift_name_msg" translatable="false">برای شیفت یک نام انتخاب کنید</string>
+    <string name="can_view_report_value" translatable="false">می تواند</string>
+    <string name="cant_view_report_value" translatable="false">نمی تواند</string>
+    <string name="employee_status_accepted_title" translatable="false">پذیرفته شده</string>
+    <string name="employee_status_rejected_title" translatable="false">رد شده</string>
+    <string name="physical_need_value" translatable="false">دارد</string>
+    <string name="physical_notneed_value" translatable="false">ندارد</string>
+    <string name="unit_expire_message" translatable="false">اعتبار واحد %1$s به پایان رسیده است.</string>
+    <string name="server_error_message" translatable="false">سامانه در حال به‌روز رسانی می باشد، لطفا کمی بعد دوباره سعی کنید.</string> <!-- changed  -->
+    <string name="no_data_find_msg" translatable="false">اطلاعاتی یافت نشد.</string>
+    <string name="exit_type_attendance_title" translatable="false">نوع خروج</string>
+    <string name="enter_type_attendance_title" translatable="false">نوع ورود</string>
+    <string name="add_success_msg" translatable="false">ثبت با موفقیت انجام شد</string>
+    <string name="request_state_registered" translatable="false">ثبت شده</string>
+    <string name="live_title_drawermenu" translatable="false">امروز</string>
+    <string name="aboutapp_title_drawermenu" translatable="false">درباره اپلیکیشن</string>
+    <string name="manage_qrcode_guid" translatable="false">کیوآرکد واحد مربوطه، برای فعال سازی حضوری کارمند</string>
+    <string name="unit_expire_date_msg" translatable="false">مهلت استفاده از سامانه دینگ برای واحد %1$s به اتمام رسیده است.</string> <!-- changed  -->  <!-- به جای شما نام واحد داینامیک نوشته شود  -->
+    <string name="update_dialog_btn" translatable="false">به‌روز رسانی</string>
+    <string name="update_dialog_ok_btn" translatable="false">متوجه شدم</string>
+
+    <string name="shiftinfo_empty_btn_guid" translatable="false">خالی کردن اطلاعات تمامی فیلد ها</string>
+    <string name="shiftinfo_save_btn_guid" translatable="false">ذخیره شیفت و به‌روز رسانی آن با سامانه</string>
+    <string name="shiftinfo_sub_shift_guid" translatable="false">نمایش ساعت های کاری هر روز در این قسمت</string>
+    <string name="shiftinfo_day_setting_guid" translatable="false">قسمت تنظیمات کلی مختص به روز انتخابی</string>
+    <string name="shiftinfo_choose_day_guid" translatable="false">انتخاب روز های هفته برای تعیین شیفت های مورد نظر</string>
+    <string name="shiftinfo_shift_title_guid" translatable="false">نام شیفت را در این قسمت وارد کنید</string>
+    <string name="service_error_400" translatable="false">اطلاعات ارسالی اشتباه است</string>
+
+    <string name="manager_shift_drawer_guid" translatable="false">بخش تعریف و نمایش شیفت های کاری</string>
+    <string name="setting_mode_switch" translatable="false">امکانات پیشرفته</string>
+    <string name="service_error_405" translatable="false">آیتم مورد نظر پیدا نشد</string>
+    <!--Attendance Page-->
+    <string name="attendance_with_leave" translatable="false">با مرخصی</string>
+    <string name="attendance_with_mission" translatable="false">با ماموریت</string>
+    <string name="attendance_more_options" translatable="false">انتخاب نوع ورود و خروج</string>
+    <string name="attendance_more_options_title" translatable="false">انتخاب نوع ورود و خروج</string>
+    <string name="attendance_option_normal" translatable="false">ورود و خروج به صورت عادی</string>
+    <string name="attendance_option_leave" translatable="false">ورود و خروج با مرخصی</string>
+    <string name="attendance_option_mission" translatable="false">ورود و خروج با ماموریت</string>
+    <string name="attendance_optiondialog_okbtn" translatable="false">اعمال</string>
+    <string name="attendance_optiondialog_cancelbtn" translatable="false">لغو</string>
+    <!--Change Mode Page-->
+    <string name="setting_status_title" translatable="false">امکانات سامانه:</string>
+    <string name="setting_status_advance_title" translatable="false">پیشرفته</string>
+    <string name="setting_status_simple_title" translatable="false">ساده</string>
+    <string name="setting_changestatus_advance_title" translatable="false">فعال سازی وضعیت پیشرفته</string>
+    <string name="setting_changestatus_simple_title" translatable="false">فعال سازی وضعیت ساده</string>
+    <string name="setting_changestatus_page_title" translatable="false">فعال سازی وضعیت پیشرفته</string>
+    <string name="setting_changestatus_page_title2" translatable="false">فعال سازی وضعیت ساده</string>
+    <string name="setting_changestatus_page_dialog_msg" translatable="false">آیا برای فعال سازی وضعیت %1$s اطمینان دارید؟</string>
+    <string name="setting_changestatus_page_dialog_yes" translatable="false">بلی</string>
+    <string name="setting_changestatus_page_dialog_no" translatable="false">خیر</string>
+    <string name="setting_changestatus_page_simpletxt" translatable="false">با انتقال به حالت ساده بخش های شیفت و درخواست های مرخصی و ماموریت و در بخش تعریف کارمند نیز، گزینه های «نیاز به فعال سازی حضوری» و «مشاهده گزارش تمام کارکنان» غیر فعال می گردد. \n
+لازم به ذکر است، در صورتی که قصد انتقال به حالت ساده را دارید، باید در بخش کارکنان، اطلاعات تمامی کارکنانی که دارای شیفت هستند را ویرایش نموده و آن ها را به حالت بدون شیفت تغییر دهید.
+</string>
+    <string name="setting_changestatus_page_advancetxt" translatable="false">با انتقال به حالت پیشرفته قابلیت های ذیل به اپلیکیشن اضافه می گردد :\n
+- شما می توانید شیفت ها و ساعت کاری مختلف برای کارکنان خود تعریف کنید.\n
+- کارکنان شما می توانند از طریق اپلیکیشن درخواست های مرخصی و یا ماموریت ساعتی خود را ثبت نموده و به شما ارسال نمایند.\n
+- شما (به عنوان مدیر) می توانید درخواست های مرخصی و یا ماموریت ارسال شده به خود را تایید و یا رد کنید.\n
+- کارمند ارشد تعیین شده از سوی شما می تواند گزارش ورود و خروج کارکنان دیگر را مشاهده نماید.\n
+- برای اطمینان از اینکه اپلیکیشن روی گوشی اصلی کارمند (گوشی تلفنی که همیشه همراه اوست) نصب شده است، می توان در بخش تعریف کارمند، وی را ملزم به انجام فعال سازی حضوری (فعال سازی با استفاده از گوشی مدیر) نمود.\n
+\n- در حالت پیشرفته می توان گزارش های بیشتری از سامانه دریافت نمود.
+</string>
+    <string name="report_list_leave" translatable="false">مرخصی دارد</string>
+    <string name="report_list_mission" translatable="false">ماموریت دارد</string>
+
+    <string name="drawer_menu_advance" translatable="false">پیشرفته</string>
+    <string name="addemployee_advance_title" translatable="false">تنظیمات پیشرفته</string>
+    <string name="drawer_menu_site" translatable="false">وبسایت دینگ</string>
+    <string name="drawer_menu_telegram" translatable="false">کانال تلگرام</string>
+    <string name="drawer_menu_telegrambot" translatable="false">اینستاگرام</string>
+
+    <string name="live_time_start" translatable="false">ساعت ورود:</string>
+    <string name="live_time_end" translatable="false">ساعت خروج:</string>
+    <string name="all_report_noitem" translatable="false">هیچ موردی یافت نشد.</string>
+    <string name="report_special_page_title" translatable="false">گزارش تفصیلی</string>
+    <string name="send_sms_btn" translatable="false">ارسال پیامک</string>
+    <string name="about_tos_btn" translatable="false">قوانین و شرایط استفاده</string>
+    <string name="setting_version_string" translatable="false">نسخه</string>
+
+    <string name="add_mobile_ninedigit_error" translatable="false">شماره موبایل باید با عدد نه شروع شود.</string>
+
+    <string name="attendanceMain_gif_click_entrance" translatable="false">برای ثبت ورود، دکمه را به سمت راست بکشید</string>
+    <string name="attendanceMain_gif_click_exitance" translatable="false">برای ثبت خروج، دکمه را به سمت چپ بکشید</string>
+
+    <string name="attendance_retry_toast" translatable="false">تلاش برای ارسال اطلاعات به سرور</string>
+    <string name="try_again" translatable="false">لطفا دوباره سعی کنید.</string>
+    <string name="start_time_forje" translatable="false">زمان شروع با فرجه خروج ساعات کاری دیگر تداخل دارد.</string>
+    <string name="end_time_forje" translatable="false">زمان پایان با فرجه خروج ساعات کاری دیگر تداخل دارد.</string>
+    <string name="new_time_forje" translatable="false">ساعت فرجه خروج با ساعات کاری دیگر تداخل دارد.</string>
+    <string name="ezafe_time_forje" translatable="false">ساعت فرجه خروج نباید قبل از شروع اضافه کار باشد.</string>
+    <!--*****************************************************************************************************-->
+    <!--*****************************************************************************************************-->
+    <!--*****************************NEWNEWNEWNEWNEWENWENWENWENWENWNEWNEWNEWNE********************************-->
+    <!--*****************************************************************************************************-->
+    <!--*****************************************************************************************************-->
+    <string name="delete_account_text" translatable="false">حذف حساب کاربری</string>
+    <string name="reminder_switch_text" translatable="false">یادآوری ثبت ورود و خروج</string>
+    <string name="request_attendance_text" translatable="false">ورود/خروج</string>
+    <string name="request_attendance_date" translatable="false">تاریخ درخواست</string>
+    <string name="request_attendance_status_open" translatable="false">درخواست باز</string>
+    <string name="request_attendance_status_finish" translatable="false">بررسی شده</string>
+    <string name="norequest_attendance_status_finish" translatable="false">هیچ درخواستی ثبت نشده است</string>
+
+    <string name="request_attendance_type_title" translatable="false">نوع</string>
+    <string name="request_attendance_time_title" translatable="false">زمان</string>
+    <string name="request_attendance_in_title" translatable="false">ورود</string>
+    <string name="request_attendance_out_title" translatable="false">خروج</string>
+    <string name="select_attendance_date_start" translatable="false">لطفا تاریخ درخواست را تعیین کنید</string>
+    <string name="request_attendance_checkin_btn" translatable="false">مشاهده کردم</string>
+    <string name="attendance_rewquest_guid_help" translatable="false">مشاهده لیست درخواست های ورود و خروج</string>
+    <string name="attendance_rewquest_add_guid_help" translatable="false">امکان ثبت درخواست ورود /خروج</string>
+
+    <string name="employee_title_requestattendance" translatable="false">نام کارمند: </string>
+    <string name="descript_title_requestattendance" translatable="false">توضیحات مدیر:</string>
+    <string name="send_requestattendance_date_title" translatable="false">تاریخ ارسال درخواست:</string>
+    <string name="requestattendance_date_title" translatable="false">تاریخ درخواست:</string>
+    <string name="status_title_requestattendance" translatable="false">وضعیت:</string>
+    <string name="request_attendance_typeview_title" translatable="false">نوع:</string>
+    <string name="request_attendance_timeview_title" translatable="false">ساعت:</string>
+    <string name="reminder_intype_message" translatable="false">یادآوری ثبت ورود</string>
+    <string name="reminder_outtype_message" translatable="false">یادآوری ثبت خروج</string>
+
+    <string name="requestattendance_time_error" translatable="false">لطفا زمان درخواست را مشخص نمایید</string>
+    <string name="daily_notif_switch_text" translatable="false">دریافت جمله روز</string>
+    <string name="call_register_title" translatable="false">دریافت کد فعال سازی از طریق تماس تلفنی</string>
+    <string name="sms_app_notavalable" translatable="false">برنامه ارسال اس ام اس بر روی دستگاه شما یافت نشد.</string>
+    <string name="sms_send_attendance" translatable="false">پیامک به صورت خودکار ارسال شد</string>
+
+    <string name="att_switch_on_txt" translatable="false">دستگاه دینگ</string>
+    <string name="att_switch_off_txt" translatable="false">موقعیت مکانی</string>
+
+    <string name="splash_site_link" translatable="false">www.dingontime.com</string>
+    <string name="selfie_toding_title" translatable="false">گرفتن تصویر سلفی</string>
+    <string name="selfie_error" translatable="false">برای ثبت ورود و خروج باید عکس سلفی ارسال گردد.</string>
+    <string name="camera_persmission_message" translatable="false">برای دسترسی به این بخش باید دسترسی به دوربین دستگاه خود را برای این برنامه فعال نمایید.</string>
+    <string name="storage_persmission_message" translatable="false">برای دسترسی به این بخش باید دسترسی به حافظه خارجی خود را برای این برنامه فعال نمایید.</string>
+    <string name="image_picker_title" translatable="false">انتخاب تصویر</string>
+    <string name="image_change_title" translatable="false">تغییر تصویر پروفایل</string>
+    <string name="take_picture_title" translatable="false">از  دوربین</string>
+    <string name="select_picture_title" translatable="false">از گالری</string>
+    <string name="image_change_btn" translatable="false">تغییر تصویر</string>
+    <string name="image_remove_btn" translatable="false">حذف تصویر</string>
+    <string name="begin_overload_title" translatable="false">اضافه کار قبل از شروع ساعت کاری</string>
+    <string name="delay_time_replace_title" translatable="false">جبران تاخیر</string>
+    <string name="overload_holiday_title" translatable="false">اضافه کار در روز تعطیل</string>
+    <string name="selfie_reqired" translatable="false">نیاز به عکس سلفی:</string>
+    <string name="selfie_reqired2" translatable="false">نیاز به عکس سلفی</string>
+    <string name="last_action_message" translatable="false">آخرین فعالیت شما \"%1$s\" میباشد آیا از ثبت \"%2$s\" دوباره مطمئن هستید؟</string>
+    <string name="last_action_empty_message" translatable="false">شما امروز \"ورود\" ثبت نکرده اید. آیا از ثبت \"خروج\" خود مطمئن هستید؟</string>
+    <!-- ImagePicker string resource start -->
+    <string name="title_choose_image_provider" translatable="false">انتخاب</string>
+    <string name="action_cancel" translatable="false">لغو</string>
+    <string name="title_gallery" translatable="false">گالری</string>
+    <string name="title_camera" translatable="false">دوربین</string>
+
+    <string name="permission_camera_denied" translatable="false">
+        <![CDATA[دسترسی فضای خارجی برای گرفتن عکس لازم است. لطفا دسترسی فضای خارجی را از تنظیمات فعال کنید < دسترسی ها]]></string>
+
+    <string name="error_failed_to_create_camera_image_file" translatable="false">خطا در ایجاد فایل تصویر گرفته شده از دوربین</string>
+    <string name="error_failed_pick_gallery_image" translatable="false">خطا در انتخاب عکس از گالری</string>
+    <string name="error_failed_to_crop_image" translatable="false">خطا در برش عکس</string>
+    <string name="error_failed_to_compress_image" translatable="false">خطا در فشرده سازی عکس</string>
+    <string name="error_task_cancelled" translatable="false">عملیات لغو شد</string>
+    <string name="error_camera_app_not_found" translatable="false">برنامه دوربین پیدا نشد</string>
+    <!-- ImagePicker string resource end -->
+
+    <!-- uCrop string resource start -->
+    <string name="ucrop_label_original" translatable="false">اصلی</string>
+    <string name="ucrop_label_edit_photo" translatable="false">ویرایش عکس</string>
+    <string name="ucrop_menu_crop" translatable="false">برش</string>
+    <string name="ucrop_rotate" translatable="false">چرخش</string>
+    <string name="ucrop_scale" translatable="false">مقیاس</string>
+    <string name="ucrop_crop" translatable="false">برش</string>
+    <!-- uCrop string resource end -->
+
+    <string name="try_again_splash" translatable="false">تلاش مجدد</string>
+    <string name="edit_guid_three" translatable="false">راهنمایی : جهت تایید یا ویرایش ورود و خروج کارمند از گزینه بعلاوه (+) در قسمت پایین همین صفحه، ساعت تردد کاربر را اضافه نمایید.\n یا از گزینه مداد در قسمت لیست ورود و خروج در همیین صفحه تردد کاربر را اصلاح کنید. \n تذکر : در صورت عدم ثبت یا ویرایش، تردد کاربر صرفا با فشردن دکمه (مشاهده کردم) ثبت نخواهد شد. </string>
+</resources>

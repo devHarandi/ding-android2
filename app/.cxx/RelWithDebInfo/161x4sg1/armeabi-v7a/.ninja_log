@@ -1,0 +1,14 @@
+# ninja log v5
+0	697	1727600644	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7fc6045d26c51763
+698	893	1727600644	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/armeabi-v7a/libding-lib.so	715ac50fdcf72d28
+0	108	0	clean	dd0b46bb1abc1651
+2	2073	1727684672	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7fc6045d26c51763
+2073	4142	1727684674	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/armeabi-v7a/libding-lib.so	715ac50fdcf72d28
+0	79	0	clean	dd0b46bb1abc1651
+1	741	0	clean	dd0b46bb1abc1651
+1	12937	1727685308	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7fc6045d26c51763
+12938	22023	1727685317	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/armeabi-v7a/libding-lib.so	715ac50fdcf72d28
+0	77	0	clean	dd0b46bb1abc1651
+0	33	0	clean	dd0b46bb1abc1651
+1	2194	1727686402	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7fc6045d26c51763
+2195	2512	1727686402	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/armeabi-v7a/libding-lib.so	715ac50fdcf72d28

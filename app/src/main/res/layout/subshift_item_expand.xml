@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline1"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.1"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.9"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline3"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.55"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline4"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.95"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <RelativeLayout
+        android:id="@+id/bar_layout"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="@color/colorPrimary"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/check_btn"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_action_check" />
+
+        <TextView
+            android:id="@+id/bar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:tag="bold"
+            android:text="@string/subshift_page_title"
+            android:textColor="@color/main_background"
+            android:textSize="@dimen/textsize_big"
+            android:textStyle="bold"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/clos_btn"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_action_close" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/start_time_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical"
+        app:layout_constraintLeft_toRightOf="@+id/end_time_layout"
+        app:layout_constraintRight_toLeftOf="@+id/guideline2"
+        app:layout_constraintTop_toBottomOf="@+id/bar_layout">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:layout_marginBottom="3dp"
+            android:text="ساعت شروع"
+            android:textColor="@color/text_color"
+            android:textSize="10sp"
+            android:visibility="visible" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/start_time_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="@drawable/button_background_dark"
+            android:tag="farsi"
+            android:text="@string/start_time_btn"
+            android:textColor="@drawable/button_dark_text_selector"
+            android:textSize="@dimen/textsize_small" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/end_time_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical"
+        app:layout_constraintLeft_toLeftOf="@+id/guideline1"
+        app:layout_constraintRight_toLeftOf="@+id/start_time_layout"
+        app:layout_constraintTop_toBottomOf="@+id/bar_layout">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:layout_marginBottom="3dp"
+            android:gravity="right"
+            android:text="ساعت پایان"
+            android:textColor="@color/text_color"
+            android:textSize="10sp"
+            android:visibility="visible" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/end_time_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="@drawable/button_background_light"
+            android:tag="farsi"
+            android:text="@string/end_time_btn"
+            android:textColor="@drawable/button_light_text_selector"
+            android:textSize="@dimen/textsize_small" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/city_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:gravity="right"
+        android:text="@string/shift_time_title"
+        android:textColor="@color/text_hint_color"
+        android:textSize="@dimen/textsize_small"
+        app:layout_constraintRight_toLeftOf="@+id/guideline2"
+        app:layout_constraintTop_toBottomOf="@+id/start_time_layout" />
+
+    <TextView
+        android:id="@+id/timewidth_txt"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:gravity="right"
+        android:tag="farsi"
+        android:text="--:--"
+        android:textColor="@color/text_color"
+        android:textSize="@dimen/textsize_small"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@+id/city_title"
+        app:layout_constraintTop_toBottomOf="@+id/end_time_layout" />
+
+    <RelativeLayout
+        android:id="@+id/add_subshift_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/timewidth_txt"
+        android:background="@drawable/drawer_background"
+        android:clickable="true">
+
+        <TextView
+            android:id="@+id/advance_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="10dp"
+            android:drawableLeft="@drawable/ic_action_expand"
+            android:gravity="right"
+            android:text="@string/advance_setting_title"
+            android:textColor="@color/text_hint_color"
+            android:textSize="@dimen/textsize_small" />
+
+        <View
+            android:id="@+id/left_line_view"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="5dp"
+            android:layout_toLeftOf="@+id/advance_title"
+            android:background="@color/colorPrimaryDark" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:id="@+id/expand_layout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintLeft_toLeftOf="@+id/guideline1"
+        app:layout_constraintRight_toLeftOf="@+id/guideline2"
+        app:layout_constraintTop_toBottomOf="@+id/add_subshift_layout"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:scrollbars="none"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/delay_time_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginBottom="3dp"
+                    android:gravity="right"
+                    android:text="@string/delay_time_btn"
+                    android:textColor="@color/text_color"
+                    android:textSize="10sp"
+                    android:visibility="visible" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/delay_time_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/button_background_dark"
+                    android:tag="farsi"
+                    android:text="@string/delay_time_btn"
+                    android:textColor="@drawable/button_dark_text_selector"
+                    android:textSize="@dimen/textsize_small" />
+            </LinearLayout>
+
+
+            <androidx.appcompat.widget.AppCompatCheckBox
+                android:id="@+id/hasexpand_check"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginTop="10dp"
+                android:theme="@style/WhiteCheck"
+                android:checked="false"
+                android:text="@string/has_expand_time_title"
+                android:textColor="@color/dark_text_color" />
+            <androidx.appcompat.widget.AppCompatCheckBox
+                android:id="@+id/begin_overload_check"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginTop="10dp"
+                android:theme="@style/WhiteCheck"
+                android:checked="false"
+                android:text="@string/begin_overload_title"
+                android:textColor="@color/dark_text_color"
+                android:visibility="gone"/>
+            <androidx.appcompat.widget.AppCompatCheckBox
+                android:id="@+id/delay_time_replace_check"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginTop="10dp"
+                android:theme="@style/WhiteCheck"
+                android:checked="false"
+                android:text="@string/delay_time_replace_title"
+                android:textColor="@color/dark_text_color"
+                android:visibility="gone"/>
+            <androidx.appcompat.widget.AppCompatCheckBox
+                android:id="@+id/calexpand_check"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginTop="10dp"
+                android:theme="@style/WhiteCheck"
+                android:checked="false"
+                android:text="@string/cal_expand_time_after_shift"
+                android:textColor="@color/dark_text_color" />
+
+            <LinearLayout
+                android:id="@+id/expand_time_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginBottom="3dp"
+                    android:gravity="right"
+                    android:text="@string/expand_time_btn"
+                    android:textColor="@color/text_color"
+                    android:textSize="10sp"
+                    android:visibility="visible" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/expand_time_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/button_background_dark"
+                    android:tag="farsi"
+                    android:text="@string/expand_time_btn"
+                    android:textColor="@drawable/button_dark_text_selector"
+                    android:textSize="@dimen/textsize_small" />
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/exit_forje_time_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginBottom="3dp"
+                    android:gravity="right"
+                    android:text="@string/exit_foje_btn"
+                    android:textColor="@color/text_color"
+                    android:textSize="10sp"
+                    android:visibility="visible" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/exit_forje_time_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/button_background_dark"
+                    android:tag="farsi"
+                    android:text="@string/exit_foje_btn"
+                    android:textColor="@drawable/button_dark_text_selector"
+                    android:textSize="@dimen/textsize_small" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

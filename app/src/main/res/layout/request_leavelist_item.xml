@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/recycler_bg"
+    android:layout_margin="5dp">
+    <ImageView
+        android:id="@+id/left_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_chevron_left_black_24dp"
+        android:layout_gravity="center"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1.2"
+        android:padding="5dp">
+        <TextView
+            android:id="@+id/name_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="نام و نام خانوادگی"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_small"
+            android:gravity="right"
+            android:padding="5dp"
+            android:layout_gravity="right"
+            android:singleLine="true"
+            android:maxLines="1"/>
+        <TextView
+            android:id="@+id/leave_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="نوع مرخصی: ........"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_small"
+            android:padding="5dp"
+            android:layout_gravity="right"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1.2"
+        android:padding="5dp">
+        <TextView
+            android:id="@+id/date_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="شنبه 5 فروردین 1396"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:padding="5dp"
+            android:layout_gravity="right"
+            android:tag="farsi"/>
+        <TextView
+            android:id="@+id/status_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="وضعیت: ........"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_small"
+            android:padding="5dp"
+            android:layout_gravity="right"/>
+    </LinearLayout>
+</LinearLayout>

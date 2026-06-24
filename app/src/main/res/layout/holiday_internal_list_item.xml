@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    android:background="@drawable/recycler_bg"
+    android:padding="15dp"
+    >
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+
+        android:layout_marginRight="15dp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentRight="true">
+        <TextView
+            android:id="@+id/internal_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="شنبه 1 فروردین"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:tag="farsi"/>
+        <TextView
+            android:id="@+id/internal_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="شنبه 1 فروردین"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:layout_marginTop="5dp"
+            android:tag="farsi"/>
+    </LinearLayout>
+    <ImageView
+        android:id="@+id/left_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:src="@drawable/ic_action_clear"
+        android:layout_centerVertical="true"
+        android:clickable="true"/>
+</RelativeLayout>

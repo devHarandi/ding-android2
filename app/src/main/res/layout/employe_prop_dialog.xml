@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/bar_layout"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/colorPrimary">
+
+        <ImageView
+            android:id="@+id/prop_check_btn"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_action_check" />
+
+        <TextView
+            android:id="@+id/time_bar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:tag="bold"
+            android:text="@string/edit_spec_btn2"
+            android:textColor="@color/main_background"
+            android:textSize="@dimen/textsize_big"
+            android:textStyle="bold"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/prop_clos_btn"
+            style="@style/Widget.AppCompat.ActionButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_action_close" />
+    </RelativeLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/activity_main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="@dimen/activity_vertical_margin"
+        android:paddingLeft="@dimen/activity_horizontal_margin"
+        android:paddingRight="@dimen/activity_horizontal_margin"
+        android:paddingTop="@dimen/activity_vertical_margin"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.3"
+            tools:layout_editor_absoluteX="128dp"
+            tools:layout_editor_absoluteY="37dp" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.7"
+            tools:layout_editor_absoluteX="283dp"
+            tools:layout_editor_absoluteY="37dp" />
+
+        <!--<LinearLayout
+            android:id="@+id/phone_layout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginBottom="3dp"
+                android:text="شماره تماس"
+                android:textColor="@color/text_color"
+                android:textSize="12sp"
+                android:visibility="visible" />
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ru.kolotnev.formattedittext.MaskedEditText
+                    android:id="@+id/phone_edttxt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_toRightOf="@+id/region_code"
+                    android:background="@drawable/new_edittext_background"
+                    android:hint="@string/phone_number_title"
+                    android:padding="10dp"
+                    android:singleLine="true"
+                    android:tag="farsi"
+                    android:text=""
+                    android:textColor="@color/text_color"
+                    app:mask="999 999 9999"
+                    app:placeholder="_" />
+
+                <TextView
+                    android:id="@+id/region_code"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:padding="10dp"
+                    android:tag="farsi"
+                    android:text="+98"
+                    android:textColor="@color/text_color"
+                    android:textSize="@dimen/textsize_small" />
+            </RelativeLayout>
+
+        </LinearLayout>-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/name_layout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            style="@style/TextLabel"
+            app:hintTextAppearance="@style/TextAppearence.TextInputLayout.MyStyle">
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/name_edttxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/new_edittext_background"
+            android:hint="@string/name_title"
+            android:maxLines="1"
+            android:padding="10dp"
+            android:singleLine="true"
+            android:textColor="@color/text_color" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/lastname_layout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/name_layout"
+            style="@style/TextLabel"
+            android:layout_marginTop="10dp"
+            app:hintTextAppearance="@style/TextAppearence.TextInputLayout.MyStyle">
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/lastname_edttxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/new_edittext_background"
+                android:hint="@string/lastname_title"
+                android:maxLines="1"
+                android:padding="10dp"
+                android:singleLine="true"
+                android:textColor="@color/text_color"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Spinner
+            android:id="@+id/gender_spinner"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/new_edittext_background"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lastname_layout" />
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:id="@+id/report_check"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/gender_spinner"
+            android:text="@string/view_all_report_title"
+            android:textColor="@color/dark_text_color"
+            android:checked="false"
+            android:layout_marginTop="3dp"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline3"
+            android:theme="@style/WhiteCheck"/>
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:id="@+id/qrneed_check"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/report_check"
+            android:text="@string/physical_reqired"
+            android:textColor="@color/dark_text_color"
+            android:checked="false"
+            android:layout_marginTop="3dp"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline3"
+            android:theme="@style/WhiteCheck"/>
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:id="@+id/selfie_check"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/qrneed_check"
+            android:text="@string/selfie_reqired2"
+            android:textColor="@color/dark_text_color"
+            android:checked="false"
+            android:layout_marginTop="3dp"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline3"
+            android:theme="@style/WhiteCheck"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

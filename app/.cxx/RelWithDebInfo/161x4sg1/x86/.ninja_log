@@ -1,0 +1,14 @@
+# ninja log v5
+0	689	1727600644	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7534aee329d3a74c
+691	869	1727600644	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/x86/libding-lib.so	e858189fc11690a7
+0	28	0	clean	dd0b46bb1abc1651
+2	2074	1727684672	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7534aee329d3a74c
+2074	4104	1727684674	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/x86/libding-lib.so	e858189fc11690a7
+0	71	0	clean	dd0b46bb1abc1651
+0	17	0	clean	dd0b46bb1abc1651
+1	12983	1727685308	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7534aee329d3a74c
+12984	22023	1727685317	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/x86/libding-lib.so	e858189fc11690a7
+0	53	0	clean	dd0b46bb1abc1651
+0	17	0	clean	dd0b46bb1abc1651
+2	2167	1727686402	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	7534aee329d3a74c
+2167	2491	1727686402	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/x86/libding-lib.so	e858189fc11690a7

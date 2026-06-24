@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:id="@+id/root"
+    android:layout_marginTop="?attr/actionBarSize"
+    android:background="@color/background_dark">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/activity_main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="@dimen/activity_vertical_margin"
+        android:paddingLeft="@dimen/activity_horizontal_margin"
+        android:paddingRight="@dimen/activity_horizontal_margin"
+        android:paddingTop="@dimen/activity_vertical_margin"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        tools:context="com.myappsun.com.myappsun..MainActivity">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.2" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.7" />
+        <androidx.constraintlayout.widget.Guideline
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:id="@+id/guideline3"
+            app:layout_constraintGuide_percent="0.25"
+            android:orientation="vertical" />
+        <androidx.constraintlayout.widget.Guideline
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:id="@+id/guideline4"
+            app:layout_constraintGuide_percent="0.75"
+            android:orientation="vertical" />
+        <!--<TextView
+            android:id="@+id/title_up"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="ورود شماره تلفن همراه"
+            android:textSize="@dimen/textsize_big"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:textColor="@color/text_color"/>-->
+
+        <TextView
+            android:id="@+id/title_two"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="@string/enter_mobile_title2"
+            android:textSize="@dimen/textsize_small"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:textColor="@color/text_color"/>
+        <TextView
+            android:id="@+id/region_code"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:padding="10dp"
+            android:gravity="center"
+            android:text="+98"
+            android:textSize="@dimen/textsize_small"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@+id/mobile_txt"
+            app:layout_constraintTop_toBottomOf="@+id/title_two"
+            android:textColor="@color/text_color"
+            android:tag="farsi"
+            android:layout_marginTop="20dp" />
+        <com.myappsun.ding.Library.formattedittext.MaskedEditText
+            android:id="@+id/mobile_txt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="20dp"
+            app:mask="! 9 9  9 9 9  9 9 9 9"
+            android:text=""
+            app:placeholder="_"
+            android:padding="10dp"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_small"
+            app:layout_constraintLeft_toRightOf="@+id/region_code"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/title_two"
+            android:background="@drawable/new_edittext_background"
+            android:tag="farsi"
+            android:gravity="left" />
+
+        <TextView
+            android:id="@+id/title_three"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:lineSpacingExtra="10dp"
+            android:text="@string/enter_mobile_title3"
+            android:textSize="@dimen/textsize_small"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/mobile_txt"
+            android:textColor="@color/text_color"
+            android:layout_marginRight="10dp"/>
+
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/title_three"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:layout_marginTop="15dp"
+            android:id="@+id/tos_layout"
+            android:layout_marginRight="10dp">
+            <androidx.appcompat.widget.AppCompatCheckBox
+                android:id="@+id/tos_check"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp"
+                android:theme="@style/WhiteCheck"/>
+            <TextView
+                android:id="@+id/tos_txt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/condition_txt"
+                android:textSize="@dimen/textsize_small"
+                android:layout_marginTop="15dp"
+                android:lineSpacingExtra="10dp"
+                android:textColor="@color/text_color"
+                android:textColorLink="@color/text_link_color"
+                android:layout_toLeftOf="@+id/tos_check"
+                android:layout_centerVertical="true"/>
+
+        </RelativeLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/send_btn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/button_background_dark"
+            android:text="@string/send_confirm_btn"
+            android:textSize="@dimen/textsize_small"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@+id/guideline3"
+            app:layout_constraintRight_toLeftOf="@+id/guideline4"
+            app:layout_constraintTop_toBottomOf="@+id/tos_layout"
+            android:textColor="@drawable/button_dark_text_selector"
+            android:enabled="false"
+            app:layout_constraintVertical_bias="1"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

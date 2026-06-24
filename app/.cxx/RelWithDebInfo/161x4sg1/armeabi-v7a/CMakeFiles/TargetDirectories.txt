@@ -1,0 +1,3 @@
+/Users/herman/Desktop/android/ding-android/app/.cxx/RelWithDebInfo/161x4sg1/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/Users/herman/Desktop/android/ding-android/app/.cxx/RelWithDebInfo/161x4sg1/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/herman/Desktop/android/ding-android/app/.cxx/RelWithDebInfo/161x4sg1/armeabi-v7a/CMakeFiles/ding-lib.dir

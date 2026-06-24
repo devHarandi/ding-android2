@@ -1,0 +1,98 @@
+apply plugin: 'com.android.application'
+
+
+repositories {
+    jcenter()
+
+    maven { url "https://jitpack.io" }
+    google()
+}
+android {
+    compileSdkVersion 34
+    buildToolsVersion '33.0.2'
+    defaultConfig {
+        applicationId "com.myappsun.ding"
+        minSdkVersion 19
+        targetSdkVersion 34
+        versionCode 214
+        versionName "2.1.5"
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+        multiDexEnabled true
+
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            ext.enableCrashlytics = false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    externalNativeBuild {
+        cmake {
+            path 'CMakeLists.txt'
+        }
+    }
+}
+//configurations.implementation {
+//    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk7:1.6.0'
+//    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib:1.8.0'
+//}
+dependencies {
+
+    constraints {
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0") {
+            because("kotlin-stdlib-jdk7 is now a part of kotlin-stdlib")
+        }
+        implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0") {
+            because("kotlin-stdlib-jdk8 is now a part of kotlin-stdlib")
+        }
+    }
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    androidTestImplementation('androidx.test.espresso:espresso-core:3.1.0', {
+        exclude group: 'com.android.support', module: 'support-annotations'
+    })
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.media:media:1.6.0'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'androidx.annotation:annotation:1.6.0'
+    implementation 'androidx.slidingpanelayout:slidingpanelayout:1.2.0'
+    implementation 'com.google.android.material:material:1.9.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'com.android.volley:volley:1.2.1'
+    implementation 'com.google.code.gson:gson:2.8.9'
+    implementation 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'
+    implementation 'com.mikhaellopez:circularimageview:3.0.2'
+    implementation 'com.github.kenglxn.QRGen:android:2.6.0'
+    implementation 'me.dm7.barcodescanner:zbar:1.9'
+    implementation 'com.google.firebase:firebase-core:21.1.1'
+    implementation  'com.google.firebase:firebase-messaging:23.1.2'
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test:rules:1.5.0'
+
+    implementation 'com.uncopt:android.justified:1.0'
+    implementation files('libs/minewBeaconScan.jar')
+    implementation files('libs/cwac-wakeful-1.1.0.jar')
+    implementation project(path: ':wowoviewpager')
+    implementation project(path: ':picker')
+    implementation 'com.romainpiel.shimmer:library:1.4.0@aar'
+    implementation 'com.github.faruktoptas:FancyShowCaseView:1.0.1'
+    implementation 'com.github.florent37:camerafragment:1.0.9'
+
+    implementation 'androidx.multidex:multidex:2.0.1'
+    //implementation 'com.robertlevonyan.components:Picker:1.1.5'
+    implementation 'com.google.android.gms:play-services-maps:18.1.0'
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+    implementation 'com.github.dhaval2404:imagepicker-support:1.7.1'
+    implementation 'io.fotoapparat:fotoapparat:2.7.0'
+}
+
+
+apply plugin: 'com.google.gms.google-services'

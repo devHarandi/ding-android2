@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "717994734049",
+    "firebase_url": "https://ding-7a38a.firebaseio.com",
+    "project_id": "ding-7a38a",
+    "storage_bucket": "ding-7a38a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717994734049:android:77288db3084e5620",
+        "android_client_info": {
+          "package_name": "com.myappsun.ding"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717994734049-o5bpg5lcp0uqt5jhf8i5b97no25vo1cn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1Ciy4FTdFRWYH10mbpi1LxJLKZ3Us3kk"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

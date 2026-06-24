@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="?attr/actionBarSize"
+    android:background="@color/background_dark"
+    android:clickable="true"
+    android:id="@+id/root">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:src="@drawable/time_out_fail"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/error_message"
+        android:scaleType="fitCenter"
+        android:layout_marginTop="5dp"/>
+<ImageButton
+    android:id="@+id/progress"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_centerInParent="true"
+    android:background="@drawable/button_background_light"
+    android:src="@drawable/ic_action_refresh"
+    android:tint="@color/colorPrimary"
+    android:padding="5dp"
+    />
+    <TextView
+        android:id="@+id/error_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/textsize_small"
+        android:textColor="@color/text_color"
+        android:text="@string/check_net_msg"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="2dp"
+        android:layout_above="@+id/progress"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:gravity="center"/>
+    <TextView
+        android:id="@+id/below_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/textsize_small"
+        android:textColor="@color/text_color"
+        android:text="@string/try_again_msg"
+        android:layout_below="@+id/progress"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:visibility="invisible"/>
+</RelativeLayout>

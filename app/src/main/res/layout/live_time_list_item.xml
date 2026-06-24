@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    android:background="@drawable/recycler_bg"
+    android:padding="15dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/exit_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:textColor="@color/text_color"
+            android:text="@string/exit_title"
+            android:layout_alignParentRight="true"/>
+        <TextView
+            android:id="@+id/exit_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:textColor="@color/text_color"
+            android:text="__:__"
+            android:layout_toLeftOf="@+id/exit_title"
+            android:layout_marginRight="5dp"
+            android:tag="farsi"/>
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/enter_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:textColor="@color/text_color"
+            android:text="@string/enter_title"
+            android:layout_alignParentRight="true"/>
+        <TextView
+            android:id="@+id/enter_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/textsize_bigsmall"
+            android:textColor="@color/text_color"
+            android:text="__:__"
+            android:layout_toLeftOf="@+id/enter_title"
+            android:layout_marginRight="5dp"
+            android:tag="farsi"/>
+    </RelativeLayout>
+
+</LinearLayout>

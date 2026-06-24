@@ -1,0 +1,14 @@
+# ninja log v5
+1	706	1727600644	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	ece6b5c00f998525
+707	887	1727600644	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/arm64-v8a/libding-lib.so	f06a274652a44ec0
+0	28	0	clean	dd0b46bb1abc1651
+2	2056	1727684672	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	ece6b5c00f998525
+2057	4152	1727684674	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/arm64-v8a/libding-lib.so	f06a274652a44ec0
+0	23	0	clean	dd0b46bb1abc1651
+0	15	0	clean	dd0b46bb1abc1651
+2	12983	1727685308	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	ece6b5c00f998525
+12984	22087	1727685317	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/arm64-v8a/libding-lib.so	f06a274652a44ec0
+0	76	0	clean	dd0b46bb1abc1651
+0	40	0	clean	dd0b46bb1abc1651
+1	2179	1727686402	CMakeFiles/ding-lib.dir/src/main/cpp/ding-lib.cpp.o	ece6b5c00f998525
+2179	2506	1727686402	../../../../build/intermediates/cxx/RelWithDebInfo/161x4sg1/obj/arm64-v8a/libding-lib.so	f06a274652a44ec0

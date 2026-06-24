@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/background_dark">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="right">
+        <TextView
+            android:id="@+id/year_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:layout_marginBottom="3dp"
+            android:text="@string/year_title"
+            android:textColor="@color/text_color"
+            android:textSize="10sp"
+            android:visibility="invisible" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/select_year_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:background="@drawable/button_background_dark"
+            android:tag="farsi"
+            android:text="@string/year_title"
+            android:textColor="@drawable/button_dark_text_selector"
+            android:textSize="@dimen/textsize_small"
+            android:padding="5dp"/>
+    </LinearLayout>
+    <RelativeLayout
+        android:id="@+id/add_subshift_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        >
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/add_subshift_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:text="@string/add_internal_holiday_title"
+            android:textColor="@color/text_hint_color"
+            android:textSize="@dimen/textsize_small"
+            android:drawableRight="@drawable/add_button"
+            android:layout_alignParentRight="true"/>
+
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/internal_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</LinearLayout>

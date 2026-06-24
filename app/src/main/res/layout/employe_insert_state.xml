@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    android:background="@color/background_dark"
+    android:layout_marginTop="?android:attr/actionBarSize"
+    android:fillViewport="true"
+    tools:context=".Activities.EmployeeManageActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/activity_main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="10dp"
+        >
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.10" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.90" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.27" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline6"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.73" />
+        <FrameLayout
+            android:id="@+id/map_container"
+            android:layout_height="0dp"
+            android:layout_width="0dp"
+            android:orientation="vertical"
+            android:background="@color/colorPrimary"
+            android:layout_marginTop="10dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/type_switch"
+            app:layout_constraintBottom_toTopOf="@+id/last_action_txt"
+            android:visibility="gone">
+            <fragment
+                android:id="@+id/map"
+                android:name="com.google.android.gms.maps.SupportMapFragment"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                tools:context="com.myappsun.studentapp.Activities.MapsActivity"
+                android:layout_marginTop="5dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_marginBottom="5dp"/>
+            <LinearLayout
+                android:id="@+id/small_info_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/light_grey"
+                android:orientation="vertical"
+                android:layout_gravity="bottom|left"
+                android:layout_margin="10dp"
+                android:gravity="center"
+                android:visibility="gone"
+                android:paddingRight="20dp"
+                android:paddingLeft="20dp">
+
+                <TextView
+                    android:id="@+id/curent_time_txt2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:tag="farsi"
+                    android:text="10:45"
+                    android:textColor="@color/dark_text_color"
+                    android:textSize="@dimen/textsize_big"
+                    android:textStyle="bold"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="5dp"/>
+                <TextView
+                    android:id="@+id/current_date_txt2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:tag="farsi"
+                    android:text="دوشنبه، 3 شهریور"
+                    android:textColor="@color/text_color"
+                    android:textSize="@dimen/textsize_small"
+                    android:layout_marginTop="5dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_below="@+id/curent_time_txt"/>
+                <TextView
+                    android:id="@+id/current_city_txt2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:text="تهران"
+                    android:textColor="@color/text_color"
+                    android:textSize="@dimen/textsize_small"
+                    android:layout_below="@+id/current_date_txt"/>
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:layout_below="@+id/current_city_txt">
+
+                    <ImageView
+                        android:id="@+id/weather_icon2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="right"
+                        android:layout_marginRight="5dp"
+                        android:layout_toLeftOf="@+id/current_temp_txt2"
+                        android:tint="@color/text_color"
+                        android:src="@drawable/ic_weather_clear"/>
+
+                    <TextView
+                        android:id="@+id/current_temp_txt2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:gravity="right"
+                        android:tag="farsi"
+                        android:text="340C"
+                        android:textColor="@color/text_color"
+                        android:textSize="@dimen/textsize_small" />
+
+                </RelativeLayout>
+
+            </LinearLayout>
+        </FrameLayout>
+        <LinearLayout
+            android:id="@+id/sate_layout"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:clickable="true"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/type_switch"
+            app:layout_constraintBottom_toTopOf="@+id/last_action_txt"
+            android:layout_marginBottom="5dp"
+            android:gravity="center"
+            android:visibility="visible">
+
+            <RelativeLayout
+                android:id="@+id/info_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_gravity="center"
+                >
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/circle_background"
+                    android:scaleType="centerCrop"
+                    android:layout_centerInParent="true"
+                    />
+                <TextView
+                    android:id="@+id/curent_time_txt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:tag="farsi"
+                    android:text="10:45"
+                    android:textColor="@color/text_color"
+                    android:textSize="@dimen/textsize_bigtime"
+                    android:textStyle="bold"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="20dp"/>
+                <TextView
+                    android:id="@+id/current_date_txt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:tag="farsi"
+                    android:text="دوشنبه، 3 شهریور"
+                    android:textColor="@color/text_color"
+                    android:textSize="@dimen/textsize_big"
+                    android:layout_marginTop="10dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_below="@+id/curent_time_txt"/>
+                <TextView
+                    android:id="@+id/current_city_txt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:text="تهران"
+                    android:textColor="@color/text_color"
+                    android:textSize="@dimen/textsize_big"
+                    android:layout_below="@+id/current_date_txt"
+                    android:visibility="visible"/>
+                <ImageView
+                    android:id="@+id/refresh_icon"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:layout_below="@+id/current_date_txt"
+                    android:src="@drawable/ic_refresh_dark"
+                    android:visibility="gone"/>
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:layout_below="@+id/current_city_txt">
+
+                    <ImageView
+                        android:id="@+id/weather_icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="right"
+                        android:layout_marginRight="5dp"
+                        android:layout_toLeftOf="@+id/current_temp_txt"
+                        android:tint="@color/text_color"
+                        android:src="@drawable/ic_weather_clear" />
+
+                    <TextView
+                        android:id="@+id/current_temp_txt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:gravity="right"
+                        android:tag="farsi"
+                        android:text="34C"
+                        android:textColor="@color/text_color"
+                        android:textSize="@dimen/textsize_big" />
+
+                </RelativeLayout>
+            </RelativeLayout>
+
+        </LinearLayout>
+        <com.myappsun.ding.Library.SwitchMultiButton
+            android:id="@+id/type_switch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:textAllCaps="false"
+            app:selectedTab="0"
+            app:strokeSwitchWidth="0dp"
+            app:selectedSwitchColor="@color/text_color"
+            app:selectedTextColor="@color/colorPrimary"
+            app:switchTabs="@array/attendance_switch"
+            app:textSize="@dimen/textsize_big"
+            app:typeface="IRANSansMobile(FaNum).ttf"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline3"
+            app:layout_constraintRight_toLeftOf="@+id/guideline4"
+            app:layout_constraintTop_toTopOf="parent"
+            android:background="@color/dark_grey" />
+        <TextView
+            android:id="@+id/last_action_txt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:textDirection="anyRtl"
+            android:tag="farsi"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/textsize_big"
+            android:layout_marginBottom="10dp"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline3"
+            app:layout_constraintRight_toLeftOf="@+id/guideline4"
+            app:layout_constraintBottom_toTopOf="@+id/enter_btn" />
+
+        <com.myappsun.ding.Library.slidetounlock.SlideLayout
+            android:id="@+id/enter_btn"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/insert_height"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/horizontal_back"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline3"
+            app:layout_constraintRight_toLeftOf="@+id/guideline4"
+            app:layout_constraintBottom_toTopOf="@+id/exit_btn">
+
+            <ImageView
+                android:id="@+id/animated_enter"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center_vertical|left"
+                android:layout_marginRight="6dp"
+                android:src="@drawable/ic_action_signin_o"
+                android:visibility="visible"/>
+
+            <!--<com.romainpiel.shimmer.ShimmerTextView
+                android:id="@+id/enter_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right|center_vertical"
+                android:layout_marginRight="8dp"
+                android:text="ورود"
+                android:textColor="@drawable/button_dark_text_selector"
+                android:textSize="@dimen/textsize_verybig"
+                app:reflectionColor="@color/colorPrimary"
+                android:gravity="right"
+                android:typeface="serif"
+                style="@style/CustomTextAppearance"/>-->
+
+            <FrameLayout
+                android:id="@+id/slide_child"
+                android:layout_width="110dp"
+                android:layout_height="match_parent"
+                android:visibility="visible">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="1px"
+                    android:background="@drawable/horizontal_slide_bg" />
+
+                <com.romainpiel.shimmer.ShimmerTextView
+                    android:id="@+id/enter_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_margin="5dp"
+                    android:gravity="center"
+                    android:text="ورود"
+                    android:textColor="@drawable/button_dark_text_selector"
+                    android:textSize="@dimen/textsize_big"
+                    android:typeface="serif"
+                    app:reflectionColor="@color/colorPrimary"
+                    android:drawableRight="@drawable/ic_action_right"
+                    />
+                <!--<ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center_vertical|right"
+                    android:layout_marginRight="6dp"
+                    android:src="@drawable/ic_action_signin_o" />-->
+
+            </FrameLayout>
+        </com.myappsun.ding.Library.slidetounlock.SlideLayout>
+
+        <com.myappsun.ding.Library.slidetounlock.SlideLayout
+            android:id="@+id/exit_btn"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/insert_height"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/horizontal_back"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline3"
+            app:layout_constraintRight_toLeftOf="@+id/guideline4"
+            app:layout_constraintBottom_toTopOf="@+id/more_option_btn"
+            android:layout_marginBottom="5dp">
+
+            <ImageView
+                android:id="@+id/animate_exit"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center_vertical|right"
+                android:layout_marginLeft="6dp"
+                android:src="@drawable/ic_action_signout_n"
+                />
+
+
+
+            <FrameLayout
+                android:id="@+id/slide_child_exit"
+                android:layout_width="110dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="right">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="1px"
+                    android:background="@drawable/horizontal_slide_bg" />
+                <com.romainpiel.shimmer.ShimmerTextView
+                    android:id="@+id/exit_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginLeft="5dp"
+                    android:gravity="center"
+                    android:text="خروج"
+                    android:textColor="@drawable/button_dark_text_selector"
+                    android:textSize="@dimen/textsize_big"
+                    android:typeface="serif"
+                    app:reflectionColor="@color/colorPrimary"
+                    android:drawableLeft="@drawable/ic_action_left"/>
+                <!--<ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center_vertical|left"
+                    android:layout_marginLeft="6dp"
+                    android:src="@drawable/ic_action_signout_n" />-->
+
+            </FrameLayout>
+        </com.myappsun.ding.Library.slidetounlock.SlideLayout>
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/more_option_btn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintRight_toLeftOf="@+id/guideline6"
+            app:layout_constraintLeft_toLeftOf="@+id/guideline5"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/button_background_verydark"
+            android:text="@string/attendance_more_options"
+            android:textColor="@drawable/button_dark_text_selector"
+            android:visibility="visible"
+            android:minHeight="0dp"
+            android:padding="8dp"
+            android:textSize="@dimen/textsize_small"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

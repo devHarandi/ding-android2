@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#00BFA5</color>
+    <color name="colorPrimaryDark">#00BFA5</color>
+    <color name="dark_text_color">#000000</color>
+    <color name="colorAccent">#52F7DE</color>
+    <color name="black_alpha_40">#66000000</color>
+    <color name="text_color">#595959</color>
+    <color name="text_hint_color">#4B6B66</color>
+    <color name="text_link_color">#127DEF</color>
+    <color name="text_linkdisable_color">#b8b9b9</color>
+    <color name="image_border_exit">#6c6c6c</color>
+    <color name="main_background">#FFFEFEFE</color>
+    <color name="background_dark">#fffefefe</color>
+    <color name="background_rec">#e79033</color>
+    <color name="background_attendance_info">#e2e2e2</color>
+    <color name="background_gray">#abadac</color>
+    <color name="dark_grey">#E5E5E5</color>
+    <color name="light_grey">#F7F7F7</color>
+
+    <!-- Here you can add color of your choice Image Picker  -->
+    <color name="ucrop_color_toolbar">@color/colorPrimaryDark</color>
+    <color name="ucrop_color_statusbar">@color/colorPrimaryDark</color>
+</resources>

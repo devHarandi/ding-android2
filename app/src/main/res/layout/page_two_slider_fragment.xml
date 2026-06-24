@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/activity_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="5dp"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:background="@color/background_dark"
+    android:layout_marginTop="?attr/actionBarSize">
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/guideline1"
+        app:layout_constraintGuide_percent="0.37"
+        android:orientation="horizontal" />
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/guideline2"
+        app:layout_constraintGuide_percent="0.35"
+        android:orientation="horizontal" />
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/guideline3"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.52" />
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/guideline6"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.69" />
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:id="@+id/guideline4"
+        app:layout_constraintGuide_percent="0.08"
+        android:orientation="vertical" />
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:id="@+id/guideline5"
+        app:layout_constraintGuide_percent="0.92"
+        android:orientation="vertical" />
+
+    <TextView
+        android:id="@+id/title_two"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:text="@string/select_one"
+        android:textSize="@dimen/textsize_big"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textColor="@color/text_color"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/have_ding_btn"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintLeft_toRightOf="@+id/emplyee_btn"
+        app:layout_constraintRight_toLeftOf="@+id/guideline5"
+        app:layout_constraintBottom_toTopOf="@+id/guideline1"
+        app:layout_constraintTop_toBottomOf="@+id/title_two"
+        android:text="@string/have_ding_btn"
+        android:textSize="@dimen/textsize_small"
+        android:background="@drawable/button_background_dark"
+        android:textColor="@drawable/button_dark_text_selector"
+        android:gravity="bottom|center_horizontal"
+        android:drawableTop="@drawable/ic_boss"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="5dp"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/emplyee_btn"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintLeft_toRightOf="@+id/guideline4"
+        app:layout_constraintRight_toLeftOf="@+id/have_ding_btn"
+        app:layout_constraintTop_toBottomOf="@+id/title_two"
+        app:layout_constraintBottom_toTopOf="@+id/guideline1"
+        android:text="@string/has_ding"
+        android:textSize="@dimen/textsize_small"
+        android:background="@drawable/button_background_dark"
+        android:textColor="@drawable/button_dark_text_selector"
+        android:gravity="bottom|center_horizontal"
+        android:drawableTop="@drawable/ic_employee"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="5dp"
+        app:layout_constraintHorizontal_chainStyle="spread" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buy_ding_btn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toRightOf="@+id/guideline4"
+        app:layout_constraintRight_toLeftOf="@+id/guideline5"
+        app:layout_constraintTop_toBottomOf="@+id/emplyee_btn"
+        android:text="@string/want_ding_btn2"
+        android:textSize="@dimen/textsize_big"
+        android:background="@drawable/button_background_light"
+        android:textColor="@drawable/button_light_text_selector"
+        android:gravity="right|center_vertical"
+        android:drawableLeft="@drawable/want_to_buy_icn"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/changesim_btn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="right|bottom"
+        android:text="@string/change_number_title"
+        android:textSize="@dimen/textsize_big"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@+id/guideline5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:textColor="@color/text_link_color"
+        android:clickable="true"
+        android:layout_marginBottom="20dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
